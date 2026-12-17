@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerca Concorsi</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f4e79">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Concorsi">
+<style>
+ body{font-family:system-ui,sans-serif;margin:0;background:#f5f6f8;color:#1c1e21}
+ header{background:#1f4e79;color:#fff;padding:14px 18px}
+ header h1{margin:0;font-size:20px} header small{opacity:.8}
+ main{max-width:900px;margin:0 auto;padding:14px}
+ .box{background:#fff;border-radius:10px;padding:12px 14px;margin-bottom:12px;box-shadow:0 1px 2px #0002}
+ .chip{display:inline-flex;align-items:center;gap:6px;background:#e3edf7;border-radius:14px;padding:3px 10px;margin:2px;font-size:14px}
+ #picklist{max-height:190px;overflow:auto;border:1px solid #ccc;border-radius:6px;margin-top:4px;background:#fff}
+ #picklist button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #eee;background:none;padding:7px 10px;cursor:pointer;font-size:14px}
+ #picklist button:hover{background:#e3edf7} #picklist b{display:inline-block;min-width:70px}
+ .chip button{border:0;background:none;cursor:pointer;font-size:16px}
+ input[type=text]{padding:7px;border:1px solid #bbb;border-radius:6px;width:120px}
+ button.add{padding:7px 12px;border:0;border-radius:6px;background:#1f4e79;color:#fff;cursor:pointer}
+ .b{border-left:5px solid #ccc} .b.idoneo{border-color:#2e9e4f} .b.forse{border-color:#e0a800} .b.non_idoneo{border-color:#c0392b}
+ .tag{font-size:12px;padding:2px 8px;border-radius:10px;color:#fff}
+ .tag.idoneo{background:#2e9e4f}.tag.forse{background:#e0a800}.tag.non_idoneo{background:#c0392b}
+ .meta{font-size:13px;color:#555;margin-top:4px} a{color:#1f4e79}
+ label{display:inline-block;margin:0 12px 6px 0;font-size:15px;padding:4px 0}
+ input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin-right:4px}
+ input[type=text]{font-size:16px;padding:10px;min-height:44px}
+ .chip b{white-space:nowrap}
+ .chip button{padding:6px 8px;min-width:32px;min-height:32px}
+ #picklist button{padding:12px 10px}
+ #refresh{margin-left:6px;border:1px solid #ffffff88;background:#ffffff22;color:#fff;border-radius:14px;padding:4px 12px;font-size:13px;cursor:pointer}
+ #altri{display:block;width:100%;padding:14px;border:0;border-radius:8px;background:#1f4e79;color:#fff;font-size:16px;cursor:pointer;margin-bottom:20px}
+ @media(max-width:600px){main{padding:8px}.box{padding:10px 12px}header h1{font-size:18px}}
+</style>
+</head>
+<body>
+<header><h1>Cerca Concorsi</h1><small id="agg">caricamento…</small></header>
+<main>
+ <div class="box">
+  <b>Il tuo profilo: classi di laurea</b><br>
+  <span id="chips"></span><br>
+  <input type="text" id="cercaClasse" placeholder="Aggiungi classe (es. lingue, LM-36)" style="width:100%;box-sizing:border-box;margin-top:6px">
+  <div id="picklist"></div>
+  <p style="font-size:13px;color:#555;margin:6px 0 0">Le classi si salvano solo sul tuo dispositivo. Clicca una classe per aggiungerla; × per toglierla.</p>
+ </div>
+ <div class="box">
+  <label><input type="checkbox" id="fIdoneo" checked> Idonei</label>
+  <label><input type="checkbox" id="fForse" checked> Forse (nessuna classe indicata)</label>
+  <label><input type="checkbox" id="fNo"> Non idonei</label>
+  <label><input type="checkbox" id="fScad" checked> Nascondi scaduti</label>
+  <input type="text" id="q" placeholder="cerca testo…" style="width:100%;box-sizing:border-box;margin-top:8px">
+ </div>
+ <div id="lista"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,6 +1,48 @@
 {
- "aggiornato": "2026-12-17T19:00:04+00:00",
+ "aggiornato": "2026-12-18T07:18:29+00:00",
  "bandi": [
+  {
+   "id": "inpa:4a99b631acb448a1a0547770be14a694",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' degli Studi di Roma La Sapienza",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4a99b631acb448a1a0547770be14a694",
+   "scadenza": "8 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO PER LA COSTITUZIONE DI UN ELENCO DI PROFESSIONISTI INTERPRETI DELLA LINGUA DEI SEGNI ITALIANA (LIS) PER IL SERVIZIO DI INTERPRETARIATO A FAVORE DEGLI STUDENTI SORDI ISCRITTI A SAPIENZA UNIVERSITÀ DI ROMA",
+   "sedi": [
+    "Lazio"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://web.uniroma1.it/trasparenza/bando/248489_02/2026"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:12358acd3a204827abdd4a253b428719",
+   "pubblicato": "2026-12-18",
+   "ente": "Ordine dei Medici Chirurghi e degli Odontoiatri della Provincia di Verbano Cusio Ossola",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=12358acd3a204827abdd4a253b428719",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "ORDINE DEI MEDICI CHIRURGHI E ODONTOIATRI DEL VERBANO-CUSIO-OSSOLA-Bando di Concorso per titoli e esami per la copertura di n. 1 posto per Area Funzionari CCNL Comparto Funzioni Centrali con contratto di assunzione a tempo indeterminato e a tempo pieno.",
+   "sedi": [
+    "Piemonte",
+    "Verbano-Cusio-Ossola"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
   {
    "id": "inpa:664aed5b66674d83a49bc410b0a44775",
    "pubblicato": "2026-12-17",
@@ -1770,6 +1812,216 @@
    "laurea": false,
    "testo_ok": true,
    "fonte": "inpa"
+  },
+  {
+   "id": "inpa:0980be81e172488db9b34f3d08d26723",
+   "pubblicato": "2026-12-17",
+   "ente": "Arma dei Carabinieri - Centro Nazionale Selezione e Reclutamento",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0980be81e172488db9b34f3d08d26723",
+   "scadenza": "16 gennaio 2027",
+   "titolo": "Concorso pubblico per esami, per l'ammissione di 69 Allievi al primo anno del 209° corso dell'Accademia Militare per la formazione di base degli Ufficiali dell'Arma dei Carabinieri",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici",
+    "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:fd206dc37242492aa967cacea2053327",
+   "pubblicato": "2026-12-17",
+   "ente": "Unione Montana Potenza Esino Musone",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=fd206dc37242492aa967cacea2053327",
+   "scadenza": "17 gennaio 2027",
+   "titolo": "SELEZIONE PUBBLICA PER SOLO COLLOQUIO PER L’ASSUNZIONE A TEMPO PIENO E DETERMINATO DI N. 2 ISTRUTTORI AMMINISTRATIVI PER LE ESIGENZE CONNESSE ALLA RICOSTRUZIONE POST SISMA 2016 AREA DEGLI ISTRUTTORI",
+   "sedi": [
+    "Marche",
+    "Macerata"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:b8bffd85ceb94053b302a32809856971",
+   "pubblicato": "2026-12-17",
+   "ente": "Comune di Spoltore",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b8bffd85ceb94053b302a32809856971",
+   "scadenza": "16 gennaio 2027",
+   "titolo": "Selezione unica per la formazione e l’utilizzo dell’elenco di idonei - Profilo Assistenti sociali",
+   "sedi": [
+    "Abruzzo"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:88aefdfb18e54630b84d95ec0c2cfc59",
+   "pubblicato": "2026-12-17",
+   "ente": "Formez PA - Centro Servizi Assistenza Studi e Formazione per L'Ammodernamento Delle P.A. - Direzione Risorse Umane Organizzazione e Performance",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=88aefdfb18e54630b84d95ec0c2cfc59",
+   "scadenza": "24 dicembre 2026",
+   "titolo": "Avviso 0811/2026 per la selezione di n. 1 risorsa (oltre 7 anni fino a 10 anni) da impegnare con contratto di collaborazione nell’ambito del Progetto “Progetto VOCE - Valorizzare Opportunità e Creare Evidenza dell'Accordo per lo sviluppo e la coesione 2021-2027 della Regione Abruzzo” di cui alla Convenzione del 17/11/2025 stipulata tra Regione Abruzzo e il Formez PA - RA 25054 Ro 53 - CUP C91C24000050001",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Selezione Professionisti ed Esperti",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:3b402a239de54f5395187034df331b9c",
+   "pubblicato": "2026-12-17",
+   "ente": "Formez PA - Centro Servizi Assistenza Studi e Formazione per L'Ammodernamento Delle P.A. - Direzione Risorse Umane Organizzazione e Performance",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3b402a239de54f5395187034df331b9c",
+   "scadenza": "24 dicembre 2026",
+   "titolo": "Avviso 0812/2026 per la selezione di n. 1 risorsa (oltre 7 anni fino a 10 anni) da impegnare con contratto di collaborazione nell’ambito del Progetto “Progetto VOCE - Valorizzare Opportunità e Creare Evidenza dell'Accordo per lo sviluppo e la coesione 2021-2027 della Regione Abruzzo” di cui alla Convenzione del 17/11/2025 stipulata tra Regione Abruzzo e il Formez PA - RA 25054 Ro 53 - CUP C91C24000050001",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Selezione Professionisti ed Esperti",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:9ea5ce283da947e18db7cfd1069761fa",
+   "pubblicato": "2026-12-17",
+   "ente": "Formez PA - Centro Servizi Assistenza Studi e Formazione per L'Ammodernamento Delle P.A. - Direzione Risorse Umane Organizzazione e Performance",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9ea5ce283da947e18db7cfd1069761fa",
+   "scadenza": "24 dicembre 2026",
+   "titolo": "Avviso 0813/2026 per la selezione di n. 1 risorsa (oltre 7 anni fino a 10 anni) da impegnare con contratto di collaborazione nell’ambito del Progetto “Progetto VOCE - Valorizzare Opportunità e Creare Evidenza dell'Accordo per lo sviluppo e la coesione 2021-2027 della Regione Abruzzo” di cui alla Convenzione del 17/11/2025 stipulata tra Regione Abruzzo e il Formez PA - RA 25054 Ro 53 - CUP C91C24000050001",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Selezione Professionisti ed Esperti",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:bd2e6d1a343f4b8d854242298d569193",
+   "pubblicato": "2026-12-17",
+   "ente": "Comune di Carmagnola",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bd2e6d1a343f4b8d854242298d569193",
+   "scadenza": "16 gennaio 2027",
+   "titolo": "AVVISO DI MOBILITA’ ESTERNA (ART. 30 COMMA 2 BIS D.LGS. 165/2001 E S.M.I.) PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO APPARTENENTE ALL’AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE – DA ASSEGNARE AL SETTORE AUTONOMO FINANZE PRESSO IL COMUNE DI CARMAGNOLA",
+   "sedi": [
+    "Piemonte",
+    "Torino"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.carmagnola.to.it/ "
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:7328d4ac6f1f49c7a63085a4ad7210be",
+   "pubblicato": "2026-12-17",
+   "ente": "Comune di Carmagnola",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7328d4ac6f1f49c7a63085a4ad7210be",
+   "scadenza": "16 gennaio 2027",
+   "titolo": "AVVISO DI MOBILITA’ ESTERNA (ART. 30 COMMA 2 BIS D.LGS. 165/2001 E S.M.I.) PER LA COPERTURA DI N. 1 POSTO DI ISTRUTTORE TECNICO A TEMPO PIENO E INDETERMINATO, INQUADRATO NELL’AREA DEGLI ISTRUTTORI, DA ASSEGNARE ALL’AREA TECNICA PRESSO IL SETTORE LAVORI PUBBLICI PRESSO IL COMUNE DI CARMAGNOLA",
+   "sedi": [
+    "Piemonte",
+    "Torino"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.carmagnola.to.it/ "
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:16c930ac82e04b8684261038ad0cac2d",
+   "pubblicato": "2026-12-17",
+   "ente": "Comune di Villanova del Ghebbo",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=16c930ac82e04b8684261038ad0cac2d",
+   "scadenza": "27 febbraio 2027",
+   "titolo": "AVVISO PUBBLICO PER L’ASSUNZIONE DI N. 1 \"ISTRUTTORE AMMINISTRATIVO CONTABILE”, AREA PROFESSIONALE “ISTRUTTORI”, MEDIANTE MOBILITÀ ESTERNA VOLONTARIA AI SENSI DELL’ART. 30 DEL D.LGS. N. 165/2001, TEMPO PIENO DI 36 ORE SETTIMANALI, RISERVATO AI DIPENDENTI IN SERVIZIO A TEMPO INDETERMINATO PRESSO LE PUBBLICHE AMMINISTRAZIONI DI CUI ALL’ART.1, COMMA 2, DEL D. LGS N. 165/2001.",
+   "sedi": [
+    "Veneto"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_veneto/_villanova_del_ghebbo/050_ban_con/"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:8b2f61398cce4753b14a8821711481a9",
+   "pubblicato": "2026-12-17",
+   "ente": "Asl Foggia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8b2f61398cce4753b14a8821711481a9",
+   "scadenza": "2 gennaio 2027",
+   "titolo": "Avviso Pubblico, per soli titoli, per il conferimento di n. 1 incarico a tempo determinato e parziale, ai sensi dell’art. 15-octies del D. Lgs. n. 502/1992 e s.m.i., di DIRIGENTE PSICOLOGO, da destinare all’attività progettuale prevista dal Programma Nazionale Equità nella Salute (PNES) FESR-FSE+ 2021-2027 – Area tematica “Prendersi cura della Salute Mentale”",
+   "sedi": [
+    "Puglia",
+    "Foggia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://sanita.puglia.it/aol/listConcorso"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
   },
   {
    "id": "inpa:0d21fb636b944a6cadaeae638c461a8f",
@@ -33670,6 +33922,26 @@
    "testo_ok": true,
    "fonte": "ente",
    "ente_letto": true
+  },
+  {
+   "id": "inpa:5dc4381103be47f7b25f8ad1fea70d27",
+   "pubblicato": "2026-11-25",
+   "ente": "Universita' degli Studi della Tuscia di Viterbo",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5dc4381103be47f7b25f8ad1fea70d27",
+   "scadenza": "4 gennaio 2027",
+   "titolo": "Selezione pubblica, per titoli e colloquio, finalizzata alla formazione preventiva di una graduatoria cui attingere per il reclutamento di personale tecnico-amministrativo dell’Area degli Operatori, settore dei servizi generali e tecnici, da destinare al laboratorio di colture in vitro del Dipartimento DAFNE per lo svolgimento delle attività previste nell’ambito del progetto FILOLEA.",
+   "sedi": [
+    "Lazio",
+    "Viterbo"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
   },
   {
    "id": "26E06689",

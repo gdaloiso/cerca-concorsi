@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T07:18:29+00:00",
+ "aggiornato": "2026-12-18T10:56:17+00:00",
  "bandi": [
   {
    "id": "inpa:4a99b631acb448a1a0547770be14a694",
@@ -40,6 +40,648 @@
    "classi": [],
    "vecchie": [],
    "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:db3d957a05594695a94e72d9d283aff2",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Albiate",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=db3d957a05594695a94e72d9d283aff2",
+   "scadenza": "10 gennaio 2027",
+   "titolo": "COMUNE DI ALBIATE - BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N.1 POSTO DI FUNZIONARIO TECNICO A TEMPO PIENO ED INDETERMINATO — AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE (EX CAT. D) — DA DESTINARE AL SETTORE TECNICO",
+   "sedi": [
+    "Lombardia",
+    "Monza e della Brianza"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.albiate.mb.it/it"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:4d975d14cd1c4d15853e4ca8d658a8ab",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Biella",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4d975d14cd1c4d15853e4ca8d658a8ab",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "COMUNE DI BIELLA - PROCEDURA DI MOBILITÀ EX ART. 30 D.LGS. 165/2001 PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI SPECIALISTA DELL’AREA DELLA VIGILANZA - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE",
+   "sedi": [
+    "Piemonte",
+    "Biella"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:f606d394ff6249ceb6d0de42c2c08aaa",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Carmignano",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f606d394ff6249ceb6d0de42c2c08aaa",
+   "scadenza": "17 gennaio 2027",
+   "titolo": "Comune di Carmignano - Avviso pubblico per la copertura tramite mobilità volontaria, ai sensi dell’art. 30 del D. Lgs. 165/2001 di n. 1 posto a tempo indeterminato e a tempo pieno nel profilo di “Funzionario tecnico” (Area Funzionari ed E.Q.) con incarico di Elevata Qualificazione di Responsabile del Settore 7 - Urbanistica ed Edilizia .",
+   "sedi": [
+    "Toscana",
+    "Prato"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.carmignano.po.it/"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:3e86dc9a488644288480b3a3d02ffb3a",
+   "pubblicato": "2026-12-18",
+   "ente": "Azienda Socio Sanitaria Territoriale Dei Sette Laghi",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3e86dc9a488644288480b3a3d02ffb3a",
+   "scadenza": "31 dicembre 2026",
+   "titolo": "AVVISO PUBBLICO PER TITOLI E COLLOQUIO PER LA COPERTURA A TEMPO DETERMINATO E PIENO DELLA DURATA DI MESI 12 DI N. 1 POSTO DI OSTETRICA AREA DEI PROFESSIONISTI DELLA SALUTE E DEI FUNZIONARI DA ASSEGNARE ALLE STRUTTURE AZIENDALI",
+   "sedi": [
+    "Lombardia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.asst-settelaghi.it/asst-comunica/bando-di-concorso/avviso-pubblico-per-titoli-e-colloquio-per-la-copertura-a-tempo-determinato-e-pieno-della-durata-di-mesi-12-di-n-1-posto-di-ostetrica-area-dei-professionisti-della-salute-e-dei-funzionari-da"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:901b1fe1dec14f4788214db8387876bc",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Naso",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=901b1fe1dec14f4788214db8387876bc",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 2 POSTI A TEMPO PARZIALE E INDETERMINATO DI FUNZIONARIO TECNICO/EQ - indetto dal Comune di Naso",
+   "sedi": [
+    "Sicilia",
+    "Messina"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://comunenaso.amministrazioneaperta.it/bandi-di-concorso-anno-2026/"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:53e82f8e884244c7890d089627b2f7ff",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Magenta",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=53e82f8e884244c7890d089627b2f7ff",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "COMUNE DI MAGENTA - CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 2 POSTI NELL'AREA DEGLI ISTRUTTORI, PROFILO PROFESSIONALE DI ISTRUTTORE AMMINISTRATIVO, CON RISERVA PRIORITARIA DI N. 1 POSTO A FAVORE DEGLI OPERATORI VOLONTARI CHE HANNO CONCLUSO SENZA DEMERITO IL SERVIZIO CIVILE UNIVERSALE OVVERO IL SERVIZIO CIVILE NAZIONALE.",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:df383ea233a9497891c9f558684a0663",
+   "pubblicato": "2026-12-18",
+   "ente": "Provincia di Lecco",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=df383ea233a9497891c9f558684a0663",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "BANDO DI SELEZIONE PUBBLICA COMPARATIVA PER LA COSTITUZIONE DI UN RAPPORTO DI LAVORO A TEMPO DETERMINATO NELLA POSIZIONE DI DIRIGENTE TECNICO",
+   "sedi": [
+    "Lombardia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.provincia.lecco.it/"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:ca160b5559b04d75b369f15be09bfc79",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Scalea",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ca160b5559b04d75b369f15be09bfc79",
+   "scadenza": "17 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA ESTERNA AI SENSI DELL’ART. 30 DEL D.LGS. 30 MARZO 2001, N. 165, PREVIO ESPERIMENTO CON ESITO NEGATIVO DELLA MOBILITÀ OBBLIGATORIA EX ART. 34-BIS DEL D.LGS. 165/2001, PER LA COPERTURA A TEMPO INDETERMINATO E PIENO (36 ORE SETTIMANALI) DI N. 4 POSTI VACANTI NELL’AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE – COMUNE DI SCALEA.",
+   "sedi": [
+    "Calabria",
+    "Cosenza"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:b1f5ecf03df244e1a87e2fb4e9939fd9",
+   "pubblicato": "2026-12-18",
+   "ente": "Azienda Socio Sanitaria Territoriale di Pavia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b1f5ecf03df244e1a87e2fb4e9939fd9",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER N.2 POSTI DI DIRIGENTE MEDICO – AREA CHIRURGICA E DELLE SPECIALITA’ CHIRURGICHE – DISCIPLINA DI UROLOGIA O DISCIPLINA AFFINE, CON DESTINAZIONE FUNZIONALE INIZIALE PRESSO LA SC UROLOGIA VOGHERA.",
+   "sedi": [
+    "Lombardia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://asst-pavia.portaletrasparenza.net/it/trasparenza/bandi-di-concorso/bandi-e-avvisi-di-selezione-per-i-quali-e-possibile-presentare-domanda-di-partecipazione.html"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:e0c2513eb23645f887f1af12d1d7eac0",
+   "pubblicato": "2026-12-18",
+   "ente": "Ordine dei Medici Chirurghi e degli Odontoiatri della Provincia di La Spezia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e0c2513eb23645f887f1af12d1d7eac0",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "Avviso di mobilità volontaria dell'OMCeO della Spezia",
+   "sedi": [
+    "Liguria",
+    "La Spezia"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.ordinemedicisp.it/amministrazione-trasparente-3-0/bandi-di-concorso.html"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:c0f459d9ad9848dbb95515aa51473384",
+   "pubblicato": "2026-12-18",
+   "ente": "CONSERVATORIO DI MUSICA \"B. MADERNA -G. LETTIMI\" DI CESENA E RIMINI",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c0f459d9ad9848dbb95515aa51473384",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO DI PROCEDURA COMPARATIVA PER IL CONFERIMENTO DI INCARICO DI LAVORO AUTONOMO NELL’AMBITO DEL PROGETTO ERASMUS+ PRESSO IL CONSERVATORIO “B. MADERNA-G. LETTIMI” DI CESENA E RIMINI",
+   "sedi": [
+    "Emilia Romagna",
+    "Forlì-Cesena"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.madernalettimi.it/",
+    "https://www.madernalettimi.it/bandi-e-graduatorie-insegnanti"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:dfe1fab8e5ec40dab250c399a119f9da",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Susegana",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dfe1fab8e5ec40dab250c399a119f9da",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI, CON RISERVA A FAVORE DEI MILITARI VOLONTARI DELLE FORZE ARMATE, PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO – AREA FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE, CCNL COMPARTO FUNZIONI LOCALI – DA ASSEGNARE ALL’AREA I SERVIZI ISTITUZIONALI E POLITICHE SOCIALI",
+   "sedi": [
+    "Veneto",
+    "Treviso"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://susegana.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=59542"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:bd5eae69a80441c6ae258310c10abbf3",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Marano di Napoli",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bd5eae69a80441c6ae258310c10abbf3",
+   "scadenza": "28 dicembre 2026",
+   "titolo": "COMUNE DI MARANO DI NAPOLI - AVVISO PUBBLICO DI PROCEDURA DI STABILIZZAZIONE AI SENSI DELL’ART. 3, COMMA 5, DEL DECRETO LEGGE N. 44 DEL 22 APRILE 2023, FINALIZZATA ALL’ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI UNA UNITA’ CON IL PROFILO DI ASSISTENTE SOCIALE, AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE",
+   "sedi": [
+    "Campania",
+    "Napoli"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:76274aaa479740f9bfa4cd9bc440e8ea",
+   "pubblicato": "2026-12-18",
+   "ente": "Provincia di Ferrara",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=76274aaa479740f9bfa4cd9bc440e8ea",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "PROVINCIA DI FERRARA - CONCORSO PUBBLICO PER SOLI ESAMI PER L'ASSUNZIONE DI N. 2 UNITA' APPARTENENTI ALL'AREA DEGLI ISTRUTTORI - PROFILO DI AGENTE DI POLIZIA LOCALE",
+   "sedi": [
+    "Emilia Romagna",
+    "Ferrara"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:f4c9155274a4404f9b38411c4ed88da9",
+   "pubblicato": "2026-12-18",
+   "ente": "Provincia di Savona",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f4c9155274a4404f9b38411c4ed88da9",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "Avviso di mobilità esterna volontaria ai sensi dell'art. 30 del D. Lgs. 30 marzo 2001, n. 165 e ss.mm.ii. per la copertura a tempo pieno e indeterminato di n. 1 posto di “Funzionario Tecnico” – Area dei Funzionari ed Elevata Qualificazione” di cui al CCNL 28 febbraio 2026 Comparto Funzioni Locali, presso la Provincia di Savona - Settore Viabilità ed edilizia.",
+   "sedi": [
+    "Liguria",
+    "Savona"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.provincia.savona.it/provinciasv/concorsi"
+   ],
+   "gu": "inpa",
+   "classi": [
+    "L-0",
+    "L-2",
+    "L-3"
+   ],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:2ad3c3bdf0914a1e938dc0aeae1e35cf",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Spresiano",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2ad3c3bdf0914a1e938dc0aeae1e35cf",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "AVVISO DI MOBILITÀ VOLONTARIA AI SENSI DELL'ART. 30 DEL D.LGS. N. 165/2001 PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO CONTABILE – AREA DEGLI ISTRUTTORI",
+   "sedi": [
+    "Veneto",
+    "Treviso"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:79409d1eeb334ff19cf5debf68a92576",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=79409d1eeb334ff19cf5debf68a92576",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "Avviso di procedura di mobilità compartimentale e intercompartimentale (art. 30 del D.Lgs. n. 165/2001 e s.m.i.) per n. 1 posto di Collaboratore settore amministrativo, presso l’Università degli Studi Mediterranea di Reggio Calabria.",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:3d014dc9e83648ca8df62022d34283fb",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3d014dc9e83648ca8df62022d34283fb",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "Avviso di procedura di mobilità compartimentale e intercompartimentale (art. 30 del D.Lgs. n. 165/2001 e s.m.i.) per n. 1 posto di Collaboratore settore tecnico, scientifico, tecnologico, informatico e dei servizi generali, presso l’Università degli Studi Mediterranea di Reggio Calabria.",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:e87d9dd5414246a2a4e5f142e30fbc0a",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e87d9dd5414246a2a4e5f142e30fbc0a",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "Avviso di procedura di mobilità compartimentale e intercompartimentale (art. 30 del D.Lgs. n. 165/2001 e s.m.i.) per n. 1 posto di Funzionario settore amministrativo - gestionale, presso l’Università degli Studi Mediterranea di Reggio Calabria.",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:92ca080a956a40b898d5054f6ba7f248",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=92ca080a956a40b898d5054f6ba7f248",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "Avviso di procedura di mobilità compartimentale e intercompartimentale (art. 30 del D.Lgs. n. 165/2001 e s.m.i.) per n. 1 posto di Funzionario settore amministrativo dipartimentale, presso l’Università degli Studi Mediterranea di Reggio Calabria.",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:0e521c9c427a4160ad068ad1e2931df0",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0e521c9c427a4160ad068ad1e2931df0",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "Avviso di procedura di mobilità compartimentale e intercompartimentale (art. 30 del D.Lgs. n. 165/2001 e s.m.i.) per n. 1 posto di Funzionario settore amministrativo-gestionale con competenze contabili, presso l’Università degli Studi Mediterranea di Reggio Calabria.",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:8d7f3adef82d4b84ba14c71a676c9c3d",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8d7f3adef82d4b84ba14c71a676c9c3d",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "Avviso di procedura di mobilità compartimentale e intercompartimentale (art. 30 del D.Lgs. n. 165/2001 e s.m.i.) per n. 1 posto di Funzionario settore amministrativo-gestionale specialista in gestione amministrativa Risorse umane, presso l’Università degli Studi Mediterranea di Reggio Calabria.",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:53b59b63612d4fd8a824484beccad1f8",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=53b59b63612d4fd8a824484beccad1f8",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "Avviso di procedura di mobilità compartimentale e intercompartimentale (art. 30 del D.Lgs. n. 165/2001 e s.m.i.) per n. 1 posto di Funzionario settore tecnico – informatico, presso l’Università degli Studi Mediterranea di Reggio Calabria.",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:5d067d140f62493d81da885bc712368e",
+   "pubblicato": "2026-12-18",
+   "ente": "EnEA - Ente Educazione Assistenza",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5d067d140f62493d81da885bc712368e",
+   "scadenza": "28 dicembre 2026",
+   "titolo": "AVVISO DI SELEZIONE IN FORMA SEMPLIFICATA PER L’ASSUNZIONE A TEMPO DETERMINATO (6 MESI) E PARZIALE A 30 ORE SETTIMANALI DI N. 1 FUNZIONARIO SERVIZIO TECNICO - INDIRIZZO SICUREZZA SUL LAVORO R.S.P.P. RESPONSABILE SERVIZIO PREVENZIONE E PROTEZIONE - AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE",
+   "sedi": [
+    "Veneto",
+    "Treviso"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.eneatreviso.it/hh/index.php"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:89902edd46b34aa0bbecbbe5572f79c9",
+   "pubblicato": "2026-12-18",
+   "ente": "AZ.OSP.UNIV.OSPEDALI RIUN.UMBERTO I-LANCISI-SALESI",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=89902edd46b34aa0bbecbbe5572f79c9",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "Avviso pubblico di mobilità, per titoli ed eventuale colloquio, per n. 1 Dirigente Ingegnere (Ingegneria Edile) da assegnare alla S.O. Gestione attività edili e impianti",
+   "sedi": [
+    "Marche",
+    "Ancona"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://trasparenza.ospedaliriuniti.marche.it/archivio22_bandi-di-concorso_0_17471_640_1.html"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:8ccfea16e21a42e2a3822c38dad139ac",
+   "pubblicato": "2026-12-18",
+   "ente": "Istituto Nazionale di Astrofisica - INAF",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8ccfea16e21a42e2a3822c38dad139ac",
+   "scadenza": "17 gennaio 2027",
+   "titolo": "Concorso pubblico per titoli ed esame, per il reclutamento di un \"Ricercatore\", Terzo Livello Professionale, con contratto di lavoro a tempo determinato della durata di un anno, per il Progetto denominato “SUPPORTO ARIZONA & ITALIA”. Cod: 2026INAFRIC-AOR-ARIZONA-045",
+   "sedi": [
+    "Lazio",
+    "Roma"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "http://www.inaf.it/it/lavora-con-noi/concorsi-e-selezioni/posizioni-a-tempo-determinato/ricercatori/",
+    "https://pica.cineca.it/inaf/"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:29832283f539444fbf74e5aeda13fbc4",
+   "pubblicato": "2026-12-18",
+   "ente": "Universita' Mediterranea di Reggio Calabria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=29832283f539444fbf74e5aeda13fbc4",
+   "scadenza": "17 gennaio 2027",
+   "titolo": "Concorso pubblico, per titoli ed esami, per n. 1 unità di personale da inquadrare nell'Area dei Funzionari, Settore Tecnico Informatico a tempo pieno e indeterminato, profilo: statistica ed elaborazione dati riferiti ai sistemi di valutazione e assicurazione della qualità del sistema universitario",
+   "sedi": [
+    "Calabria",
+    "Reggio Calabria"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:5a634f40c5ab4848854e2d42d885b355",
+   "pubblicato": "2026-12-18",
+   "ente": "Autorita' di Sistema portuale dello Stretto",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5a634f40c5ab4848854e2d42d885b355",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "Mobilità volontaria tra AdSP per n. 1 posto di Quadro A – Ufficio Appalti e Gare",
+   "sedi": [
+    "Sicilia",
+    "Messina"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.pa33.it/PORTOMESSINA/SchedeGeneriche/Detail/59310/14/275/SchedeGeneriche"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:c611719ac27440f28fce03a222cd7d38",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Pavia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c611719ac27440f28fce03a222cd7d38",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI UN POSTO DI FUNZIONARIO TECNICO (AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE) esperto agronomo A TEMPO INDETERMINATO E A TEMPO PIENO",
+   "sedi": [
+    "Lombardia",
+    "Pavia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://pavia.trasparenza-valutazione-merito.it"
+   ],
+   "gu": "inpa",
+   "classi": [
+    "L-13",
+    "L-25",
+    "L-32",
+    "L-7",
+    "LM-17",
+    "LM-35",
+    "LM-6",
+    "LM-69",
+    "LM-73",
+    "LM-75",
+    "LM-79"
+   ],
+   "vecchie": [
+    "74/S",
+    "77/S"
+   ],
+   "laurea": true,
    "testo_ok": true,
    "fonte": "inpa"
   },
@@ -46116,6 +46758,29 @@
    "categoria": "Concorso",
    "urls": [
     "https://www.mim.gov.it/web/miur-usr-marche/commissioni-e-graduatorie-dpit-2939/2025"
+   ],
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:82f331c6845c43089ac5c767cea221d5",
+   "pubblicato": "2026-09-10",
+   "ente": "Provincia di Monza e della Brianza",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=82f331c6845c43089ac5c767cea221d5",
+   "scadenza": "15 gennaio 2027",
+   "titolo": "Avvisi di interpello in corso sugli elenchi di idonei della Provincia MB e gli Enti convenzionati - profilo \"Agente di Polizia Locale\"",
+   "sedi": [
+    "Monza e della Brianza",
+    "Lombardia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.provincia.mb.it/"
    ],
    "gu": "inpa",
    "classi": [],

@@ -131,7 +131,7 @@ def main():
             }
     print("inPA: scarico i concorsi aperti…")
     nuovi = 0
-    for k, b in inpa.raccogli().items():
+    for k, b in inpa.raccogli(noti=bandi).items():
         if k in bandi:
             continue
         testo = b.pop("testo")
@@ -139,6 +139,24 @@ def main():
                     "laurea": has_degree_requirement(testo), "testo_ok": True, "fonte": "inpa"}
         nuovi += 1
     print(f"  {nuovi} nuovi da inPA")
+    # bandi inPA già salvati senza classi: l'allegato PDF (il bando vero) non era mai stato letto
+    da_rileggere = [k for k, b in bandi.items()
+                    if b.get("fonte") in ("inpa", "ente") and k.startswith("inpa:")
+                    and not b["classi"] and not b.get("pdf_letto") and not scaduto(b)]
+    if da_rileggere:
+        print(f"inPA: leggo gli allegati PDF di {len(da_rileggere)} bandi senza classi…")
+        trovati = 0
+        for k, (testo, ids) in inpa.rileggi_allegati(da_rileggere).items():
+            b = bandi[k]
+            b["pdf_letto"] = True
+            if testo:
+                b["classi"] = extract_classes(testo)
+                b["vecchie"] = extract_old(testo)
+                b["laurea"] = has_degree_requirement(testo) or b["laurea"]
+                b["fonte"] = "inpa"
+                b["ente_letto"] = bool(b["classi"]) or b.get("ente_letto", False)
+                trovati += bool(b["classi"])
+        print(f"  classi trovate per {trovati} bandi")
     arricchisci(bandi)
     kept = list(bandi.values())  # la pagina nasconde le scadute
     kept.sort(key=lambda b: b["pubblicato"], reverse=True)

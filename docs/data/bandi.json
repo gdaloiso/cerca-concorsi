@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T16:48:32+00:00",
+ "aggiornato": "2026-12-20T10:32:55+00:00",
  "bandi": [
   {
    "id": "inpa:732524dab3564aafbb00e1d5d9681df5",
@@ -283,6 +283,94 @@
    "classi": [],
    "vecchie": [],
    "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:259c436e17354a6dbb95d12fad465bfd",
+   "pubblicato": "2026-12-19",
+   "ente": "Comune di Giugliano In Campania",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=259c436e17354a6dbb95d12fad465bfd",
+   "scadenza": "4 gennaio 2027",
+   "titolo": "MANIFESTAZ. INTERESSE UTILIZZO IDONEI GRADUAT. CONCORSI PUBB. ALTRI ENTI CHE APPLICANO IL CCNL AREA FUNZ. LOC. PER LA COPERTURA A TEMPO PIENO E INDET. 4 OPERATORI ESPERTI",
+   "sedi": [
+    "Campania"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.giugliano.na.it/sito/trasparenza/5056/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:f06b28071c954a5a8127479f6c60add9",
+   "pubblicato": "2026-12-19",
+   "ente": "Comune di Giugliano In Campania",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f06b28071c954a5a8127479f6c60add9",
+   "scadenza": "4 gennaio 2027",
+   "titolo": "MANIFESTAZ. INTERESSE UTILIZZO IDONEI GRADUATORIE CONCORSI PUBBLICI ALTRI ENTI CHE APPLICANO IL CCNL FUNZ. LOC. FINALIZZATO ALLA COPERTURA A TEMPO PIENO E INDET. 1 FUNZ. AMM.VO.",
+   "sedi": [
+    "Campania",
+    "Napoli"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.giugliano.na.it/sito/trasparenza/5056/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:064497bc031b44d7a8607c364e4c9187",
+   "pubblicato": "2026-12-19",
+   "ente": "Comune di Terrazzo",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=064497bc031b44d7a8607c364e4c9187",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 (UNO) POSTO DI AGENTE DI POLIZIA LOCALE, AREA DEGLI ISTRUTTORI, A TEMPO PIENO E INDETERMINATO DA ASSEGNARE ALL'AREA TECNICA AI SENSI DELL'ART. 35 DEL DECRETO LEGISLATIVO N. 165/2001.",
+   "sedi": [
+    "Veneto",
+    "Verona"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:57a383b98b4e4982b41710df14f000e1",
+   "pubblicato": "2026-12-19",
+   "ente": "Comune di Benestare",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=57a383b98b4e4982b41710df14f000e1",
+   "scadenza": "30 dicembre 2026",
+   "titolo": "AVVISO DI PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE AI SENSI DELL'ARTICOLO 13 DEL CCNL 23.02.2026 FUNZIONI LOCALI RISERVATA AL PERSONALE DEL COMUNE DI BENESTARE, PER LA COPERTURA DI N. 01 POSTO DI ISTRUTTORE AMMINISTRATIVO-CONTABILE NELL'AREA DEGLI ISTRUTTORI DA DESTINARE ALL’AREA AMM.VA-FINANZIARIA E TRIBUTI.",
+   "sedi": [
+    "Calabria"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
    "testo_ok": true,
    "fonte": "inpa"
   },

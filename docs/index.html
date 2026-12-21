@@ -54,6 +54,12 @@
   <label><input type="checkbox" id="fForse" checked> Forse (nessuna classe indicata)</label>
   <label><input type="checkbox" id="fNo"> Non idonei</label>
   <label><input type="checkbox" id="fScad" checked> Nascondi scaduti</label>
+  <label style="display:block;margin-top:8px">Ordina per
+   <select id="ordine">
+    <option value="idoneita">idoneità, poi scadenza</option>
+    <option value="scadenza">scadenza (più vicina prima)</option>
+    <option value="pubblicazione">data di pubblicazione (più recente prima)</option>
+   </select></label>
   <input type="text" id="q" placeholder="cerca testo…" style="width:100%;box-sizing:border-box;margin-top:8px">
  </div>
  <div id="lista"></div>

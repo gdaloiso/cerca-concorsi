@@ -26,6 +26,14 @@ inp.addEventListener("input",picklist);inp.addEventListener("focus",picklist);in
 document.getElementById("picklist").addEventListener("mousedown",e=>e.preventDefault());
 function rimuovi(c){profilo=profilo.filter(x=>x!==c);salva();}
 
+const RANGO={idoneo:0,forse:1,non_idoneo:2};
+function confronta(ordine){
+  const sc=(a,b)=>(a.s||1e15)-(b.s||1e15);                       // senza scadenza in fondo
+  const pub=(a,b)=>(b.b.pubblicato||"").localeCompare(a.b.pubblicato||"");
+  if(ordine==="scadenza")return(a,b)=>sc(a,b)||pub(a,b);
+  if(ordine==="pubblicazione")return(a,b)=>pub(a,b)||sc(a,b);
+  return(a,b)=>RANGO[a.v]-RANGO[b.v]||sc(a,b);
+}
 function render(){
   picklist();
   document.getElementById("chips").innerHTML=profilo.map(c=>`<span class="chip" title="${nome(c)}"><b>${c}</b> ${nome(c)}<button onclick="rimuovi('${c}')" title="rimuovi">×</button></span>`).join("")||"<i>nessuna classe</i>";
@@ -33,16 +41,16 @@ function render(){
   const ok={idoneo:fIdoneo.checked,forse:fForse.checked,non_idoneo:fNo.checked};
   const rows=DATI.map(b=>({b,v:verdetto(b),s:scadDate(b.scadenza)}))
     .filter(r=>ok[r.v]&&!(fScad.checked&&r.s&&r.s<now)&&(!q||(r.b.titolo+" "+r.b.ente).toLowerCase().includes(q)))
-    .sort((a,b)=>({idoneo:0,forse:1,non_idoneo:2}[a.v]-{idoneo:0,forse:1,non_idoneo:2}[b.v])||((a.s||1e15)-(b.s||1e15)));
+    .sort(confronta(document.getElementById("ordine").value));
   const tot=rows.length;
   document.getElementById("lista").innerHTML=rows.slice(0,LIMITE).map(({b,v})=>`
    <div class="box b ${v}"><span class="tag ${v}">${ETICHETTA[v]}</span>
     <a href="${b.url}" target="_blank" rel="noopener"><b>${b.titolo||b.id}</b></a>
-    <div class="meta">${b.ente} · scadenza: ${b.scadenza||"n/d"} · GU ${b.pubblicato}<br>
+    <div class="meta">${b.ente} · scadenza: ${b.scadenza||"n/d"} · pubblicato: ${b.pubblicato}<br>
     Classi richieste: ${b.classi.length?b.classi.map(c=>`<span title="${nome(c)}">${c}${nome(c)?" ("+nome(c)+")":""}</span>`).join(", "):(b.testo_ok?"non indicate nel testo":"testo non disponibile")}</div></div>`).join("")||"<p>Nessun bando con questi filtri.</p>";
   document.getElementById("lista").insertAdjacentHTML("beforeend",tot>LIMITE?`<button id="altri" onclick="LIMITE+=60;render()">Mostra altri (${tot-LIMITE} rimanenti)</button>`:"");
 }
-["fIdoneo","fForse","fNo","fScad","q"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{LIMITE=60;render();}));
+["fIdoneo","fForse","fNo","fScad","ordine","q"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{LIMITE=60;render();}));
 let ultimoCaricamento=0;
 function intestazione(d,errore){
   const el=document.getElementById("agg");

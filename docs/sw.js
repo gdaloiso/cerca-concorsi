@@ -1,5 +1,5 @@
 // Service worker: app utilizzabile offline. Interfaccia da cache, dati "prima la rete, poi la cache".
-const VERSIONE = "v2";
+const VERSIONE = "v3";
 const CACHE = "cerca-concorsi-" + VERSIONE;
 const SHELL = ["./", "index.html", "app.js", "manifest.webmanifest", "data/classi.json",
                "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];

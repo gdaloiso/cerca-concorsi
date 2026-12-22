@@ -1,6 +1,1290 @@
 {
- "aggiornato": "2026-12-21T12:32:10+00:00",
+ "aggiornato": "2026-12-22T12:25:21+00:00",
  "bandi": [
+  {
+   "id": "inpa:f21e39f420cf4cc8ab05303aaf82b0cb",
+   "pubblicato": "2026-12-22",
+   "ente": "Unione Dei Comuni Valle del Savio",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f21e39f420cf4cc8ab05303aaf82b0cb",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "AVVISO DI SELEZIONE PUBBLICA, PER ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 AGENTE DI POLIZIA LOCALE - AREA DEGLI ISTRUTTORI - DA ASSEGNARE AL SETTORE POLIZIA LOCALE DEL COMUNE DI CESENA",
+   "sedi": [
+    "Emilia Romagna",
+    "Forlì-Cesena"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.unionevallesavio.it/concorsi"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:a3354f3218c04409b3f97c7d8aba38f8",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Olgiate Olona",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a3354f3218c04409b3f97c7d8aba38f8",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "AVVISO ESPLORATIVO DI MOBILITA’ ESTERNA VOLONTARIA - EX ART.30 D.LGS 165/2001 PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N.1 POSTO DI “OPERATORE ESPERTO” AREA DEGLI OPERATORI ESPERTI PRESSO LA BIBLIOTECA COMUNALE SETTORE PUBBLICA ISTRUZIONE CULTURA",
+   "sedi": [
+    "Lombardia",
+    "Varese"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:84ae94eb2c464bdaabea2df4c499175c",
+   "pubblicato": "2026-12-22",
+   "ente": "Centro Residenziale Anziani",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=84ae94eb2c464bdaabea2df4c499175c",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 3 POSTI DI OPERATORE SOCIO SANITARIO A TEMPO PIENO ED INDETERMINATO (EX CAT. B1-AREA OPERATORI ESPERTI – C.C.N.L. PERSONALE DEL COMPARTO FUNZIONI LOCALI)",
+   "sedi": [
+    "Veneto",
+    "Vicenza"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:ed26b638c83448c6b3015ba534a9bbbd",
+   "pubblicato": "2026-12-22",
+   "ente": "La Quiete Azienda Pubblica di Servizi alla Persona",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ed26b638c83448c6b3015ba534a9bbbd",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "CONCORSO PER SOLI ESAMI PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE AMMINISTRATIVO A TEMPO PIENO ED INDETERMINATO",
+   "sedi": [
+    "Friuli Venezia Giulia",
+    "Udine"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:9482c7c0d1a34e1ab4b39b05b662608c",
+   "pubblicato": "2026-12-22",
+   "ente": "Universita' degli Studi di Udine",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9482c7c0d1a34e1ab4b39b05b662608c",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Concorso pubblico per esami, con eventuale preselezione, per la copertura di n. 1 posto Area dei Collaboratori, settore tecnico, scientifico, tecnologico, informatico e dei servizi generali, prioritariamente riservato ai volontari delle Forze armate ai sensi del D.lgs. n. 66 del 15 marzo 2010, articoli 678 e 1014, da assumere con rapporto di lavoro subordinato a tempo indeterminato a tempo pieno, per le attività previste presso l’Azienda Agraria Universitaria dell’Università degli Studi di Udine",
+   "sedi": [
+    "Friuli Venezia Giulia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://goto.uniud.it/to/916",
+    "https://pica.cineca.it/uniud "
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:636877f2f2904427a519972b6fbb6882",
+   "pubblicato": "2026-12-22",
+   "ente": "Ambito Territoriale Ottimale di Avellino",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=636877f2f2904427a519972b6fbb6882",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Concorso pubblico AMBITO TERRITORIALE OTTIMALE AVELLINO",
+   "sedi": [
+    "Avellino",
+    "Campania"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.halleyweb.com/atoavellino/zf/index.php/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:0c928c19446941a9adec9b307abc27a5",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Santa Margherita Ligure",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0c928c19446941a9adec9b307abc27a5",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Comune di Santa Margherita Ligure - Concorso Pubblico per esami per l’assunzione, a tempo pieno e indeterminato, di n. 1 Operaio Manutentore – Area degli “Operatori Esperti” CCNL Comparto Funzioni Locali",
+   "sedi": [
+    "Liguria"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:5dfde6e9e77c4ef7a44d7aed94ea8882",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Sulzano",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5dfde6e9e77c4ef7a44d7aed94ea8882",
+   "scadenza": "18 gennaio 2027",
+   "titolo": "Concorso pubblico, per soli esami, per l’assunzione a tempo pieno (36 ore settimanali) e indeterminato di n. 1 Funzionario Tecnico – Area dei funzionari e dell’elevata qualificazione.",
+   "sedi": [
+    "Lombardia",
+    "Brescia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.sulzano.bs.it"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-23",
+    "LM-24",
+    "LM-3",
+    "LM-35",
+    "LM-4"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:61ac974efbc542e488a897246f47c02e",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Trinitapoli",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=61ac974efbc542e488a897246f47c02e",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO E INDETERMINATO, CON IL PROFILO PROFESSIONALE DI AGENTE DI POLIZIA LOCALE - AREA DEGLI ISTRUTTORI – CCNL ENTI LOCALI.",
+   "sedi": [
+    "Puglia",
+    "Barletta-Andria-Trani"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://trinitapoli.halleyweb.it/zf/index.php/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:34bda9ce8649495896091a752bfe63a7",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Sestu",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=34bda9ce8649495896091a752bfe63a7",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Procedura di passaggio tra le aree in deroga ai sensi dell'articolo 13, commi 6, 7, 8 del CCNL Comparto Funzioni Locali del 16/11/2022 finalizzata alla copertura del posto di specialista tecnico",
+   "sedi": [
+    "Sardegna"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:62bf0ede4e0a47dc9c59bb2f6df07a2a",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Ferrara - SERVIZIO PERSONALE - GESTIONE GIURIDICA",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=62bf0ede4e0a47dc9c59bb2f6df07a2a",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Comune di Ferrara – Mobilità esterna - 1 posto \"Istruttore tecnico\" - da destinare a competenze tecniche presso una delle strutture direzionali dell’ente",
+   "sedi": [
+    "Emilia Romagna",
+    "Ferrara"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.ferrara.it/it/b/35296/mobilit-esterna-1-posto-istruttore-tecnico-da-destinare-a-competenze-t"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:6ed802941dde4375bd7db074b623e7cf",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Sestu",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6ed802941dde4375bd7db074b623e7cf",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Indizione procedura di passaggio tra le aree in deroga ai sensi dell'articolo 13, commi 6, 7, 8 del CCNL Comparto Funzioni Locali del 16/11/2022 finalizzata alla copertura dei posti di specialista amministrativo contabile, istruttore amministrativo contabile e collaboratore amministrativo",
+   "sedi": [
+    "Sardegna"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:80c3254d9c444feea15ec22651aa26af",
+   "pubblicato": "2026-12-22",
+   "ente": "Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=80c3254d9c444feea15ec22651aa26af",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "SELEZIONE PUBBLICA, PER TITOLI E COLLOQUIO, FINALIZZATA ALL’ASSUNZIONE DI N. 1 UNITA’ DI PERSONALE DA ASSUMERE CON CONTRATTO DI LAVORO A TEMPO DETERMINATO, A TEMPO PIENO IDONEA ALL'ESERCIZIO DI FUNZIONI ASCRIVIBILI AL PROFILO PROFESSIONALE DI RICERCATORE – LIV. III PRESSO IL CENTRO DI RICERCA DIFESA E CERTIFICAZIONE DEL CREA PER IL PROGETTO QUERCUS",
+   "sedi": [
+    "Lazio",
+    "Roma"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.crea.gov.it/web/guest/bandi-a-tempo-determinato?idBando=7336608&isPostBack=&startFrom=0&elemForPage=8&total=96&dateSelected=&keywordsPlaceholder=Parole%20chiave&publishDate=&datepicker=&centriSelect=&keywordsSelect="
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:46933022573f4217856ca7726bd24fe0",
+   "pubblicato": "2026-12-22",
+   "ente": "AZIENDA SPECIALE CONSORTILE OVEST SOLIDALE ",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=46933022573f4217856ca7726bd24fe0",
+   "scadenza": "29 gennaio 2027",
+   "titolo": "AMBITO BRESCIA OVEST - AVVISO DI SELEZIONE PUBBLICA PER TITOLI ED ESAMI PER LA COPERTURA DI N. 1 POSTO DI RESPONSABILE AREA MINORI E FAMIGLIA - CAT. FUNZIONARIO ELEVATA QUALIFICAZIONE - A TEMPO PIENO E INDETERMINATO",
+   "sedi": [
+    "Lombardia",
+    "Brescia"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-39",
+    "LM-50",
+    "LM-51",
+    "LM-57",
+    "LM-78",
+    "LM-85",
+    "LM-87",
+    "LM-88"
+   ],
+   "vecchie": [
+    "57/S",
+    "58/S",
+    "65/S",
+    "87/S",
+    "89/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:b3c4f7fd0ca94cbdaf3555d08d92099b",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Fontaneto D'Agogna",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b3c4f7fd0ca94cbdaf3555d08d92099b",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "AVVISO DI MOBILITÀ ESTERNA VOLONTARIA EX ART. 30 D.LGS. N. 165/2001, PER LA COPERTURA DI N. 1 POSTO DI “OPERAIO/ AUTISTA SCUOLABUS PER AREA LAVORI PUBBLICI, URBANISTICA ED EDILIZIA” – AREA DEGLI OPERATORI ESPERTI - A TEMPO PIENO ED INDETERMINATO",
+   "sedi": [
+    "Piemonte",
+    "Novara"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.halleyweb.com/c003066/zf/index.php/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:b97afcfdbbdd49b5aac95156ecf5a2b2",
+   "pubblicato": "2026-12-22",
+   "ente": "Consorzio Sociale Valle dell'Irno - Ambito S6",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b97afcfdbbdd49b5aac95156ecf5a2b2",
+   "scadenza": "6 gennaio 2027",
+   "titolo": "AVVISO MANIFESTAZIONE DI INTERESSE DI IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI ESPLETATI DA ALTRI ENTI PER LA COPERTURA DI N.2 POSTI DI FUNZIONARIO ASSISTENTE SOCIALE “AREA DEI FEQ” A TEMPO PIENO ED INDETERMINATO",
+   "sedi": [
+    "Campania",
+    "Salerno"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:3ff74b0182e344e1bcde911df36bac9e",
+   "pubblicato": "2026-12-22",
+   "ente": "Agenzia Regionale per la Protezione dell'Ambiente della Lombardia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3ff74b0182e344e1bcde911df36bac9e",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO DI MOBILITA’ ESTERNA PER PASSAGGIO DIRETTO TRA PUBBLICHE AMMINISTRAZIONI EX ART. 30, COMMA 1, D.LGS. 165/2001 E S.M.I., PER LA COPERTURA DI N. 1 POSTO DI COLLABORATORE AMMINISTRATIVO PROFESSIONALE, AREA DEI PROFESSIONISTI DELLA SALUTE E DEI FUNZIONARI, CCNL COMPARTO SANITÀ VIGENTE, A TEMPO PIENO E INDETERMINATO, DA ASSEGNARE ALLA DIREZIONE GENERALE – U.O. SPP E BENESSERE ORGANIZZATIVO",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-14",
+    "L-16",
+    "L-18",
+    "L-33",
+    "L-36"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:823aa3452e13475cb9747e34f06e8556",
+   "pubblicato": "2026-12-22",
+   "ente": "Provincia di Massa Carrara",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=823aa3452e13475cb9747e34f06e8556",
+   "scadenza": "23 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI “ISTRUTTORE AMMINISTRATIVO-CONTABILE” - AREA DEGLI ISTRUTTORI - A TEMPO PIENO ED INDETERMINATO – COMPARTO FUNZIONI LOCALI, CON RISERVA PRIORITARIA DI LEGGE (ai sensi del D. Lgs. n. 66/2010 artt. 1014 comma 4 e 678 comma 9)",
+   "sedi": [
+    "Toscana",
+    "Massa-Carrara"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://provinciams.etrasparenza.it/archivio22_bandi-di-concorso_0_26188_639_1.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:6b2ea19b54014c078dccfd4b9ac28568",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di San Zeno Naviglio",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6b2ea19b54014c078dccfd4b9ac28568",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 POSTO DI ISTRUTTORE TECNICO (AREA DEGLI ISTRUTTORI - EX CAT. C) A TEMPO PARZIALE E INDETERMINATO (18 ORE)",
+   "sedi": [
+    "Lombardia",
+    "Brescia"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-35",
+    "LM-4",
+    "LM-48"
+   ],
+   "vecchie": [
+    "28/S",
+    "3/S",
+    "38/S",
+    "4/S",
+    "54/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:6c91eb9efc214d5db934a0dd4a7bf83f",
+   "pubblicato": "2026-12-22",
+   "ente": "Camera di Commercio Industria Artigianato e Agricoltura di Catanzaro Crotone e Vibo Valentia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6c91eb9efc214d5db934a0dd4a7bf83f",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "CCIAA CATANZARO CROTONE VIBO VALENTIA: SELEZIONE PUBBLICA PER TITOLI ED ESAMI, PER LA COPERTURA DI N. 3 POSTI, A TEMPO PIENO E INDETERMINATO, NELL’AREA DEGLI ISTRUTTORI DEL CCNL COMPARTO FUNZIONI LOCALI, PER I PROFILI PROFESSIONALI DI “ISTRUTTORE PROCESSI ORGANIZZATIVI DI SUPPORTO”, “ISTRUTTORE SERVIZI ANAGRAFICI, DI REGOLAZIONE DEL MERCATO E DI E-GOVERNMENT” E “ISTRUTTORE SERVIZI PROMOZIONALI, PER LO SVILUPPO DELLE IMPRESE, IL TURISMO E L’ORIENTAMENTO AL LAVORO”",
+   "sedi": [
+    "Calabria"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://czkrvv.camcom.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:a06ddefefe1f4cb284e46e6b82ae1e90",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Pontedera",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a06ddefefe1f4cb284e46e6b82ae1e90",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO PROFILO PROFESSIONALE “SPECIALISTA AMMINISTRATIVO-CONTABILE” – AREA DEI FUNZIONARI ED E.Q. PER I SERVIZI DEMOGRAFICI DEL COMUNE DI PONTEDERA",
+   "sedi": [
+    "Toscana"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.pontedera.pi.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-56",
+    "LM-62",
+    "LM-63",
+    "LM-77",
+    "LMG/01"
+   ],
+   "vecchie": [
+    "22/S",
+    "64/S",
+    "70/S",
+    "71/S",
+    "84/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:5cd6cf1111034d73a01b032c9bf04829",
+   "pubblicato": "2026-12-22",
+   "ente": "Ministero dell'Interno - Direzione centrale per gli affari generali e le politiche del personale della Polizia di Stato - Servizio Concorsi",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5cd6cf1111034d73a01b032c9bf04829",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Concorso pubblico, per titoli ed esami, per la copertura di 2 posti da vice ispettore tecnico del ruolo degli ispettori tecnici della Polizia di Stato nel settore servizio sanitario, profilo professionale di ottica, indetto con D.C.P. del 17/12/2026",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.poliziadistato.it/articolo/32126b2a41a989b67553755646",
+    "https://www.poliziadistato.it/articolo/32126b2a41a989b67553755646"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:480b8104ebfe4dcfadda45dbea54f71a",
+   "pubblicato": "2026-12-22",
+   "ente": "Azienda Socio Sanitaria Territoriale di Pavia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=480b8104ebfe4dcfadda45dbea54f71a",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, PER N.2 POSTI DI TECNICO SANITARIO DI LABORATORIO BIOMEDICO AREA DEI PROFESSIONISTI DELLA SALUTE E DEI FUNZIONARI",
+   "sedi": [
+    "Lombardia",
+    "Pavia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://asst-pavia.portaletrasparenza.net/it/trasparenza/bandi-di-concorso/bandi-e-avvisi-di-selezione-per-i-quali-e-possibile-presentare-domanda-di-partecipazione.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:6995357664834ef999fca65b6314fc18",
+   "pubblicato": "2026-12-22",
+   "ente": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Ascoli Piceno",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6995357664834ef999fca65b6314fc18",
+   "scadenza": "22 gennaio 2027",
+   "titolo": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Ascoli Piceno",
+   "sedi": [
+    "Marche"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:4feda7f8c4034e0d87c36942976c9b84",
+   "pubblicato": "2026-12-22",
+   "ente": "Provincia di Livorno",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4feda7f8c4034e0d87c36942976c9b84",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Provincia di Livorno - INTERPELLO PER L’ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N. 1 UNITÀ DA ASSUMERE NELL’AREA DEI FUNZIONARI - PROFILO SPECIALISTA IN MATERIE AMMINISTRATIVE CONTABILI.",
+   "sedi": [
+    "Toscana",
+    "Livorno"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:90ff2e2a3e6b436fb89f9251c7a168ef",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Valenzano",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=90ff2e2a3e6b436fb89f9251c7a168ef",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "Selezione interna per progressione tra aree ex art. 13 commi 6, 7 e 8 CCNL 16.11.2022 (regime transitorio in deroga), come modificato dall'art. 12, comma 1 del CCNL 2022-2024, per la copertura di n. 1 posto di \"Funzionario ed elevate qualificazioni\" (ex cat. D1) - Settore Polizia Locale\".",
+   "sedi": [
+    "Puglia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.valenzano.ba.it/EG0/EGSCHTST49.HBL?en=e1130&MESSA=PUBBLICA",
+    "https://www.comune.valenzano.ba.it/amministrazione/trasparenza/bandi_di_concorso/scheda_bando_di_concorso_7.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:7dc9f1870f8c4a128c923a91555040d9",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Lainate",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7dc9f1870f8c4a128c923a91555040d9",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "SELEZIONE PUBBLICA PER ESAMI PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 4 ISTRUTTORI AMMINISTRATIVI CONTABILI - AREA DEGLI ISTRUTTORI DA DESTINARE A VARI UFFICI DI CUI N.1 POSTO RISERVATO AGLI OPERATORI VOLONTARI SCU (SERVIZIO CIVILE UNIVERSALE) CHE ABBIANO CONCLUSO IL SERVIZIO CIVILE UNIVERSALE SENZA DEMERITO AI SENSI DELLA LEGGE N. 74/2023 E N.1 POSTO RISERVATO AI VOLONTARI DELLE FORZE ARMATE AI SENSI DEL D.LGS. N.66/2010",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://lainate.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:a046f33c61324b69a47eb77ed610378e",
+   "pubblicato": "2026-12-22",
+   "ente": "Imt Alti Studi di Lucca",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a046f33c61324b69a47eb77ed610378e",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Selezione pubblica per titoli e colloquio per l’assunzione di una (1) posizione nell’Area dei Collaboratori, a tempo indeterminato, settore Amministrativo",
+   "sedi": [
+    "Toscana",
+    "Lucca"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.imtlucca.it"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:02c10d1979c24231b09072ef9a49fc5d",
+   "pubblicato": "2026-12-22",
+   "ente": "Universita' Ca' Foscari di Venezia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=02c10d1979c24231b09072ef9a49fc5d",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "UNIVERSITÀ CA' FOSCARI VENEZIA - Concorso pubblico, per titoli ed esami, per n. 2 persone a t. ind., area Collaboratori, settore tecnico, scientifico, tecnologico, informatico e dei servizi generali, profilo Sviluppatore Web, per le esigenze dell’Ufficio Applicativi e Web - ASIT dell’Università Ca’ Foscari Venezia, di cui n. 1 posto è prioritariamente riservato ai volontari del Servizio Civile Universale e Nazionale, ai sensi del D.L. 44/2023, convertito con Legge 74/2023",
+   "sedi": [
+    "Veneto",
+    "Venezia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.unive.it/web/it/17557/personale-tecnico-amministrativo-pta?tipologia=ConcorsoPTA&cod=2026-UNVE000-0294715&hash=a37364acf87f02890fa61e6826459870"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:3ae8bb44ffa34e4888b88408f000a507",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Gazzada Schianno",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3ae8bb44ffa34e4888b88408f000a507",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "COMUNE DI GAZZADA SCHIANNO - CONCORSO PUBBLICO FUNZIONARIO TECNICO A TEMPO PIENO E INDETERMINATO CON INCARICO EQ",
+   "sedi": [
+    "Lombardia",
+    "Varese"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.gazzada-schianno.va.it/it"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-35",
+    "LM-4"
+   ],
+   "vecchie": [
+    "28/S",
+    "3/S",
+    "4/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:bb9fa390eeda47b381554410519c028f",
+   "pubblicato": "2026-12-22",
+   "ente": "Accademia di Belle Arti di Urbino",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bb9fa390eeda47b381554410519c028f",
+   "scadenza": "12 gennaio 2027",
+   "titolo": "Accademia Belle Arti Urbino - AVVISO PUBBLICO PER L’ACQUISIZIONE DI CANDIDATURE AI FINI DELLA COSTITUZIONE DEL NUCLEO DI VALUTAZIONE DELL’ACCADEMIA DI BELLE ARTI DI URBINO – TRIENNIO 2027/2030",
+   "sedi": [
+    "Marche",
+    "Pesaro e Urbino"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_marche/_accademia_di_belle_arti_di_urbino/050_ban_con/2026/Documenti_1797863581168/",
+    "https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_marche/_accademia_di_belle_arti_di_urbino/050_ban_con/2026/Documenti_1797863581168/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:498d9676859b49fc9396cfe4c1065565",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Mortara",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=498d9676859b49fc9396cfe4c1065565",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Avviso pubblico di mobilità volontaria esterna a tempo pieno e indeterminato di n. 1 Istruttore Tecnico",
+   "sedi": [
+    "Lombardia",
+    "Pavia"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.mortara.pv.it/amministrazione/trasparenza/bandi_di_concorso/scheda_bando_di_concorso_49.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:458f20bc8dc44fffa05fc98ee7de3817",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Pinarolo Po",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=458f20bc8dc44fffa05fc98ee7de3817",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "COMUNE DI PINAROLO PO - CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO INDETERMINATO DI OPERAIO SPECIALIZZATO EX CAT. B",
+   "sedi": [
+    "Lombardia",
+    "Pavia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.pinarolopo.pv.it/it-it/home"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:f118736e2d6e413c954462ce59bdba6e",
+   "pubblicato": "2026-12-22",
+   "ente": "Ordine degli Avvocati di Bolzano - Rechtsanwaltskammer Bozen",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f118736e2d6e413c954462ce59bdba6e",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "ORDINE DEGLI AVVOCATI DI BOLZANO - AVVISO DI MOBILITA’ ESTERNA, AI SENSI DELL’ART. 30 DEL D. LGS. N. 165/2001 E SS.MM.II., PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI DUE UNITÁ DI “ASSISTENTE AMMINISTRATIVO CONTABILE” AREA DEGLI ASSISTENTI - CCNL FUNZIONI CENTRALI 06/08/2026.",
+   "sedi": [
+    "Trentino Alto Adige",
+    "Bolzano"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.ordineavvocati.bz.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:0f76ac0728f643439ae8b0cce529ab93",
+   "pubblicato": "2026-12-22",
+   "ente": "Universita' Politecnica delle Marche",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0f76ac0728f643439ae8b0cce529ab93",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Università Politecnica delle Marche - Selezione pubblica",
+   "sedi": [
+    "Marche",
+    "Ancona"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.univpm.it/Entra/Ateneo/Bandi_concorsi_e_gare/Concorsi/Personale_Tecnico_Amministrativo_2/Concorsi_pubblici_PTA_riepilogo",
+    "https://www.univpm.it/Entra/Ateneo/Bandi_concorsi_e_gare/Concorsi/Personale_Tecnico_Amministrativo_2/Concorsi_pubblici_PTA_riepilogo/Concorsi_Pubblici_PTA_-_con_domande_in_scadenza/435_2026_1CO_tecn_DISCO"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:845f6ed65d4c4a1abff19173a64e3c5f",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Aprilia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=845f6ed65d4c4a1abff19173a64e3c5f",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "AVVISO DI MANIFESTAZIONE D'INTERESSE per idonei in graduatorie vigenti di concorsi pubblici a tempo indeterminato, sia pieno che parziale, riservati esclusivamente agli appartenenti alle categorie protette art. 1 Legge 68/99, espletati da altre Amministrazioni per la copertura di n. 1 (uno) posto a tempo indeterminato e pieno con il prof. profes. di Collaboratore Amministrativo, Area degli Operatori Esperti, da destinare al III Settore “ISTRUZIONE, CULTURA E SOCIALE” del Comune di Aprilia (LT).",
+   "sedi": [
+    "Lazio",
+    "Latina"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://dgegovpa.it/Aprilia/amministrazionetrasparente/BandiConcorso",
+    "https://dgegovpa.it/Aprilia/amministrazionetrasparente/BandiConcorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:49e4f34772b64a63b8e5c48da56ca02b",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Somma Lombardo",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=49e4f34772b64a63b8e5c48da56ca02b",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Comune di Somma Lombardo-avviso di mobilità esterna _Ufficio Personale- per n. 1 istruttore amministrativo",
+   "sedi": [
+    "Lombardia",
+    "Varese"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:bddd199dd1144623a4c99c5bdba2f8c7",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Frosinone",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=bddd199dd1144623a4c99c5bdba2f8c7",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 2 POSTI DI DIRIGENTE TECNICO, A TEMPO PIENO E INDETERMINATO, DI CUI N. 1 POSTO RISERVATO AL PERSONALE INTERNO AVENTE TITOLO AI SENSI DELLA NORMATIVA VIGENTE.",
+   "sedi": [
+    "Lazio",
+    "Frosinone"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://servizi.comune.frosinone.it/openweb/pratiche/registri.php?sezione=concorsi "
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-23",
+    "LM-24",
+    "LM-25",
+    "LM-26",
+    "LM-28",
+    "LM-29",
+    "LM-3",
+    "LM-33",
+    "LM-35",
+    "LM-4",
+    "LM-48"
+   ],
+   "vecchie": [
+    "28/S",
+    "29/S",
+    "3/S",
+    "31/S",
+    "32/S",
+    "36/S",
+    "38/S",
+    "4/S",
+    "54/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:e4d5a49e0ef74741bac46369b9c2dda9",
+   "pubblicato": "2026-12-22",
+   "ente": "comune di Valmontone",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e4d5a49e0ef74741bac46369b9c2dda9",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO NEL PROFILO PROFESSIONALE DI ISTRUTTORE TECNICO AREA DEGLI ISTRUTTORI CON ORARIO DI LAVORO DI 36 ORE SETTIMANALI",
+   "sedi": [
+    "Lazio",
+    "Roma"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "L-8",
+    "L-9",
+    "LM-23",
+    "LM-24",
+    "LM-25",
+    "LM-26",
+    "LM-27",
+    "LM-29",
+    "LM-3",
+    "LM-32",
+    "LM-35",
+    "LM-4",
+    "LM-48"
+   ],
+   "vecchie": [
+    "04",
+    "07",
+    "08"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:7f4d3ef6b75742259bc785f6b0335289",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Gabicce Mare",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7f4d3ef6b75742259bc785f6b0335289",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO PARZIALE (PART-TIME ORIZZONTALE 50%) E INDETERMINATO DI UN ISTRUTTORE AMMINISTRATIVO, AREA DEGLI ISTRUTTORI C.C.N.L. FUNZIONI LOCALI, PRESSO IL IV SETTORE “RISORSE” DEL COMUNE DI GABICCE MARE.",
+   "sedi": [
+    "Marche",
+    "Pesaro e Urbino"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.gabicce-mare.pu.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:6239b4cb124644e9ba0a1fde593133a9",
+   "pubblicato": "2026-12-22",
+   "ente": "Unione Montana Feltrina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6239b4cb124644e9ba0a1fde593133a9",
+   "scadenza": "22 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER L'ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 FUNZIONARIO AMMINISTRATIVO CONTABILE (AREA FUNZIONARI ED ELEVATA QUALIFICAZIONE CCNL FUNZIONI LOCALI) PRESSO IL COMUNE DI SELVA DI CADORE (BL)",
+   "sedi": [
+    "Veneto",
+    "Belluno"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200416a&NodoSel=23"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:abd5312790794b699758ea396ac695f7",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Zibido San Giacomo",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=abd5312790794b699758ea396ac695f7",
+   "scadenza": "22 gennaio 2027",
+   "titolo": "Concorso pubblico, per esami, per la copertura di n. 1 posto, a tempo pieno ed indeterminato, del profilo professionale di Istruttore Tecnico – Area degli Istruttori (ex cat. C).",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-35",
+    "LM-4",
+    "LM-48",
+    "LM-75"
+   ],
+   "vecchie": [
+    "28/S",
+    "3/S",
+    "38/S",
+    "4/S",
+    "54/S",
+    "82/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:d9132df5022e422cb059fb016ed86d6c",
+   "pubblicato": "2026-12-22",
+   "ente": "Irccs Istituto Nazionale Tumori - Fondazione Pascale",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d9132df5022e422cb059fb016ed86d6c",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "I.R.C.C.S. FONDAZIONE G. PASCALE - AVVISO DI MOBILITA’ AI SENSI DELL’ART. 30, COMMA 1, DEL D.LGS 165/2001 E SS.MM.II. IN ATTUAZIONE DELL’ART. 54 DEL CCNL DIRIGENZA MEDICA E SANITARIA 2016-2018, PER TITOLI E COLLOQUIO, PER LA COPERTURA A TEMPO INDETERMINATO DI N. 1 POSTO DI DIRIGENTE MEDICO – DISCIPLINA ORTOPEDIA E TRAUMATOLOGIA, OCCORRENTE PER LE ESIGENZE DELL'ISTITUTO",
+   "sedi": [
+    "Campania",
+    "Napoli"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:93c0dfe90e8d4b48a7a1a88703eadca4",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Ferrara - SERVIZIO PERSONALE - GESTIONE GIURIDICA",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=93c0dfe90e8d4b48a7a1a88703eadca4",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Comune di Ferrara-Avviso pubblico incarico art. 90 del d.lgs 267/2000 \"Componente ufficio di staff del Sindaco\"",
+   "sedi": [
+    "Emilia Romagna",
+    "Ferrara"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.ferrara.it/it/b/35272/tempo-determinato-e-pieno-selezione-conferimento-incarico-di-component"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:7e099d0d41c84af8b796bfefa0865341",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Bastia Umbra",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7e099d0d41c84af8b796bfefa0865341",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Avviso pubblico di mobilità volontaria esterna, ai sensi dell’art. 30 del d.lgs.165/2001, per la copertura di n. 1 (uno) posto nel profilo professionale di Funzionario della Vigilanza - Area dei Funzionari ed Elevata Qualificazione, a tempo indeterminato e con orario a tempo pieno (36 ore settimanali) da assegnare al Settore Polizia Locale",
+   "sedi": [
+    "Umbria",
+    "Perugia"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.bastia.pg.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:8048ca244e2e485a948da6b587d9851c",
+   "pubblicato": "2026-12-22",
+   "ente": "Istituto Nazionale di Astrofisica - INAF",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8048ca244e2e485a948da6b587d9851c",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "Concorso pubblico, per titoli ed esami, riservato esclusivamente ai soggetti appartenenti alle categorie di cui all’art. 1 della legge 68/99, Collaboratore di Amministrazione VII liv. a tempo indeterminato per Servizi Amministrativi Cod: 2026INAFAMM-OAA-Legge68-009",
+   "sedi": [
+    "Toscana",
+    "Firenze"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "http://www.inaf.it/it/lavora-con-noi/concorsi-e-selezioni/posizioni-a-tempo-indeterminato/amministrativi",
+    "https://pica.cineca.it/inaf/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:efef3c1cd627441784cb57e188e92103",
+   "pubblicato": "2026-12-22",
+   "ente": "Provincia di Parma",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=efef3c1cd627441784cb57e188e92103",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Interpello per la copertura a tempo pieno e indeterminato di n.1 posto di Istruttore amministrativo presso il Comune di Fontanellato- Ufficio Segreteria",
+   "sedi": [
+    "Emilia Romagna",
+    "Parma"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.fontanellato.pr.it/",
+    "https://provinciaparma.elixforms.it/rwe2/module_preview.jsp?MODULE_TAG=INTER_DS19"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:20d676089923451492d86a4fbb047ec8",
+   "pubblicato": "2026-12-22",
+   "ente": "Comunita' Montana Valli del Verbano",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=20d676089923451492d86a4fbb047ec8",
+   "scadenza": "1 febbraio 2027",
+   "titolo": "AVVISO DI SELEZIONE PER LA COSTITUZIONE DI UN \"ELENCO DI RISERVA\" PER L'ASSUNZIONE A TEMPO DETERMINATO DI OPERAI AGRICOLO/FORESTALI LIVELLO II OPERAIO QUALIFICATO - AI SENSI DEL CCNL E CIRL PER LA LOMBARDIA, PER GLI ADDETTI AI LAVORI DI SISTEMAZIONE IDRAULICA - FORESTALE E IDRAULICO - AGRARIA",
+   "sedi": [
+    "Lombardia",
+    "Varese"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://vallidelverbano.va.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:65bf561f82814f34b46eeb1e9208d666",
+   "pubblicato": "2026-12-22",
+   "ente": "Comune di Rezzato",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=65bf561f82814f34b46eeb1e9208d666",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "COMUNE DI REZZATO - BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI 1 POSTO DI ISTRUTTORE DIRETTIVO TECNICO - AREA DEI FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI (EX CAT. D) A TEMPO PIENO ED INDETERMINATO DA ASSEGNARE AL SETTORE TECNICO GESTIONE DEL TERRITORIO.",
+   "sedi": [
+    "Lombardia",
+    "Brescia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://trasparenza.comune.rezzato.bs.it/pagina639_bandi-di-concorso.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-4",
+    "LM-48",
+    "LM-69",
+    "LM-74",
+    "LM-75",
+    "LM-79"
+   ],
+   "vecchie": [
+    "04",
+    "28/S",
+    "4/S",
+    "54/S",
+    "77/S",
+    "82/S",
+    "85/S",
+    "86/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
   {
    "id": "inpa:de25e3394d874246b483fecb6e42cf10",
    "pubblicato": "2026-12-21",
@@ -1455,6 +2739,1847 @@
    "testo_ok": true,
    "fonte": "ente",
    "ente_letto": true
+  },
+  {
+   "id": "inpa:30e9b6cc19fe45e8b530a86807859438",
+   "pubblicato": "2026-12-21",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=30e9b6cc19fe45e8b530a86807859438",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "Accademia Aeronautica Militare 2027",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://concorsi.difesa.it",
+    "https://concorsi.difesa.it"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:09fb97aec4724fb7b84d42e232a456c2",
+   "pubblicato": "2026-12-21",
+   "ente": "Ministero della Difesa - SEGREDIFESA - Direzione Generale per il Personale Militare I Reparto",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=09fb97aec4724fb7b84d42e232a456c2",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "Accademia Marina Militare 2027",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://concorsi.difesa.it",
+    "https://concorsi.difesa.it"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:11a6b24d677a43c5b00fe335d8457841",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Buccinasco",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=11a6b24d677a43c5b00fe335d8457841",
+   "scadenza": "22 gennaio 2027",
+   "titolo": "COMUNE DI BUCCINASCO - AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA ESTERNA AI SENSI DELL’ART. 30 DEL D.LGS. N. 165/2001 E S.M.I. PER LA COPERTURA, A TEMPO PIENO, DI N. 1 POSTO DI ISTRUTTORE AMMINISTRATIVO CONTABILE - AREA DEGLI ISTRUTTORI, DA ASSEGNARE AL SERVIZIO RISORSE UMANE",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://buccinasco.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7318"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:6ff1bebcc572436f9b51ec962d7f403d",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Malo",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6ff1bebcc572436f9b51ec962d7f403d",
+   "scadenza": "22 gennaio 2027",
+   "titolo": "COMUNE DI MALO - BANDO DI CONCORSO PUBBLICO, PER SOLI ESAMI, PER L’ASSUNZIONE A TEMPO INDETERMINATO E PARZIALE - 25 ORE SETTIMANALI - DI UN ISTRUTTORE AMMINISTRATIVO – AREA DEGLI ISTRUTTORI",
+   "sedi": [
+    "Veneto",
+    "Vicenza"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:35226d18dfda478588805728653b6c0f",
+   "pubblicato": "2026-12-21",
+   "ente": "Universita' degli Studi di Parma",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=35226d18dfda478588805728653b6c0f",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "CONCORSO PUBBL. PER ESAMI,PER N. 3 COLLAB.-SETT. AMM.VO,PER LE STRUTTURE AMM.VE DI ATENEO,TEMPO PIENO E IND.,AMBITO RICERCA/DIDATT.,DI CUI N. 1 RIS. AI SENSI ART. 35,C. 3BIS,LETT. A)-D.LGS. 165/2001-UNIV. PARMA",
+   "sedi": [
+    "Emilia Romagna",
+    "Parma"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.unipr.it/node/18059",
+    "https://pica.cineca.it/unipr/2026ptac015"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:9ace7cc7f672489b88a3db0ea354356c",
+   "pubblicato": "2026-12-21",
+   "ente": "Istituto Nazionale di Astrofisica - INAF",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9ace7cc7f672489b88a3db0ea354356c",
+   "scadenza": "4 gennaio 2027",
+   "titolo": "Concorso pubblico per titoli ed esame, per 2 \"Tecnologi”, III Liv.Prof., a tempo pieno e determinato, per 8 mesi, eventualmente prorogabile sul progetto progetto ECHO-TWIN (Azioni 1.1.2 RISE e 1.1.3b NET) Cod: 2026INAFTEC-OCT-ETNETERISE-002",
+   "sedi": [
+    "Sicilia",
+    "Catania"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "http://www.inaf.it/it/lavora-con-noi/concorsi-e-selezioni/posizioni-a-tempo-determinato/tecnologi/",
+    "https://pica.cineca.it/inaf/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:30b30212093449ffb18bc859eea3f604",
+   "pubblicato": "2026-12-21",
+   "ente": "Istituto Nazionale di Astrofisica - INAF",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=30b30212093449ffb18bc859eea3f604",
+   "scadenza": "6 gennaio 2027",
+   "titolo": "Concorso pubblico per titoli ed esame, per il reclutamento di un Ricercatore Terzo Livello Professionale, con contratto di lavoro a tempo determinato e regime di impegno a tempo pieno, della durata di due anni, prorogabile Cod: 2026INAFRIC-OAS-105250201-013",
+   "sedi": [
+    "Emilia Romagna",
+    "Bologna"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "http://www.inaf.it/it/lavora-con-noi/concorsi-e-selezioni/posizioni-a-tempo-determinato/ricercatori/",
+    "https://pica.cineca.it/inaf/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:691fd1883843459d9521fdfac1cf4e0d",
+   "pubblicato": "2026-12-21",
+   "ente": "Azienda Sanitaria Provinciale di Agrigento",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=691fd1883843459d9521fdfac1cf4e0d",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Indizione avviso pubblico per il superamento del precariato del personale dirigenziale e non, diverse aree, in possesso dei requisiti di cui all’art. 1 co. 268 lett. b) della l. n. 234/2021 e ss.mm.ii. e dei criteri di priorità di cui al Protocollo di Intesa del 31.03/2023 come integrati dalla Direttiva assessoriale prot./servizio1/n. 43887 del 04/08/2023",
+   "sedi": [
+    "Sicilia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://trasparenza.aspag.it/openweb/pratiche/bando_trasparenza.php?sezione=concorsi&id=1983&CSRF=4d01cd6ed7f30e1354db340f3edd109c"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:e03157d7f1d34c1db56b345d17e12a80",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Spoltore",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e03157d7f1d34c1db56b345d17e12a80",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Selezione interna per titoli per la progressione verticale ai sensi dell’art. 13 del CCNL funzioni locali del 23.02.2026, riservata al personale di ruolo del Comune di Spoltore, per la copertura di n. 2 posti a tempo pieno e indeterminato di “Funzionario amministrativo” – Area dei funzionari e dell’E.Q.",
+   "sedi": [
+    "Abruzzo",
+    "Pescara"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.spoltore.pe.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:02a032287cc6493f88430a62a84bafbb",
+   "pubblicato": "2026-12-21",
+   "ente": "Universita' degli Studi di Milano - Bicocca",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=02a032287cc6493f88430a62a84bafbb",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "UNI. MILANO-BICOCCA/CONCORSO PUBBLICO/PER ESAMI/N. 4 POSTI/AREA DEI FUNZIONARI/S. P. AMM-GEST/T. INDETERMINATO E PIENO/AREA EDILIZIA, GESTIONE STRUTTURE E SERVIZI E AREA APPROVVIGIONAMENTI BENI E SERVIZI",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.unimib.it/ateneo/gare-e-concorsi/cod-26pta055",
+    "https://www.unimib.it/ateneo/gare-e-concorsi/cod-26pta055"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-14",
+    "LMG/01"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:de0cd8d34a854b078330b1b100d4535f",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Torrice",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=de0cd8d34a854b078330b1b100d4535f",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA ESTERNA AI SENSI DELL'ART. 30 DEL D.LGS. 30 MARZO 2001, N. 165 PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PARZIALE (18 ORE SETTIMANALI – 50%) DI \"ISTRUTTORE TECNICO\" – AREA DEGLI ISTRUTTORI (CCNL FUNZIONI LOCALI 16 NOVEMBRE 2022)",
+   "sedi": [
+    "Lazio",
+    "Frosinone"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:8f64ed9cfbe84555b17f03ed4c4c6341",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Castelpetroso",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8f64ed9cfbe84555b17f03ed4c4c6341",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER TITOLI ED ESAMI PER LA COPERTURA DI N.1 POSTO – AREA DEI FUNZIONARI AD ELEVATA QUALIFICAZIONE – PROFILO FUNZIONARIO DI VIGILANZA (EX CAT. D) PART-TIME ED INDETERMINATO.",
+   "sedi": [
+    "Molise",
+    "Isernia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.castelpetroso.is.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:dd9be037bba64c5da7e903dbc8b64f0c",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Monteviale",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=dd9be037bba64c5da7e903dbc8b64f0c",
+   "scadenza": "12 gennaio 2027",
+   "titolo": "Concorso pubblico per soli esami per l’assunzione a tempo pieno e indeterminato di n. 1 Istruttore Tecnico – Area degli Istruttori – Comune di Monteviale",
+   "sedi": [
+    "Veneto"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-4"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:ad0d80dd18e84e098bac71aa5e393b55",
+   "pubblicato": "2026-12-21",
+   "ente": "Azienda Sanitaria Provinciale Crotone",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ad0d80dd18e84e098bac71aa5e393b55",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER FORMAZIONE GRADUATORIA DI DISPONIBILITA’ PER CONFERIMENTO INCARICHI, A TEMPO DETERMINATO, PER DIRIGENTE MEDICO – DISCIPLINA NEONATOLOGIA - TIN.",
+   "sedi": [
+    "Calabria",
+    "Crotone"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:886417773e664d6fa5003fb33a54770d",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Cecina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=886417773e664d6fa5003fb33a54770d",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "Selezione pubblica per l'assunzione a tempo indeterminato e pieno di n. 1 unità nel profilo professionale di \"istruttore amministrativo-contabile\", Area Istruttori (ex cat. C) interamente riservata alle categorie di cui all'art. 1 ed agli iscritti nell'elenco di cui all'art. 8 della Legge 12 marzo 1999, n. 68",
+   "sedi": [
+    "Toscana"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://trasparenza.comune.cecina.li.it/archivio22_bandi-di-concorso_0_37030_639_1.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:a6fd7e663d5a401a850890c7ae48263a",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Arzignano",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a6fd7e663d5a401a850890c7ae48263a",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "COMUNE DI ARZIGNANO-AVVISO DI MOBILITÀ, ex.art. 30 D.LGS. 165/2001, PER L’EVENTUALE ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN “OPERATORE ESPERTO – COLLABORATORE TECNICO MANUTENTIVO” - DA ASSEGNARE ALL'AREA LAVORI PUBBLICI, SQUADRA ESTERNA.",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:3101844a33c3421496437369df859c01",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Nichelino",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3101844a33c3421496437369df859c01",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "COMUNE DI NICHELINO (TO) - AVVISO DI MANIFESTAZIONE DI INTERESSE PER IDONEI IN GRADUATORIE DI CONCORSI PUBBLICI ESPLETATI DA ALTRI ENTI DELL’AREA FUNZIONI LOCALI, PER LA COPERTURA DI N. 1 POSTO DI DIRIGENTE TECNICO – CCNL AREA FUNZIONI LOCALI - A TEMPO INDETERMINATO E PIENO DA ASSEGNARE ALL’AREA LAVORI PUBBLICI E MANUTENZIONI",
+   "sedi": [
+    "Piemonte"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:7d040c04bfaf4e5eb79626383b3de549",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Nichelino",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=7d040c04bfaf4e5eb79626383b3de549",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "COMUNE DI NICHELINO (TO) - BANDO PUBBLICO DI MOBILITA’ VOLONTARIA ESTERNA, AI SENSI DELL’ART. 30 DEL D.LGS. N. 165/2001, PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO AMMINISTRATIVO - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE (EX CAT. D) - A TEMPO INDETERMINATO E PIENO - DA ASSEGNARE ALL’AREA ECONOMICO – FINANZIARIA E RISORSE UMANE - SERVIZIO GESTIONE RISORSE UMANE, RELAZIONI SINDACALI E FORMAZIONE.",
+   "sedi": [
+    "Piemonte"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:9cc4bc4d19f44ead8cad79ce420039c3",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Tremezzina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9cc4bc4d19f44ead8cad79ce420039c3",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI UN POSTO A TEMPO PARZIALE (50% – 18 ORE SETTIMANALI) E INDETERMINATO CON PROFILO PROFESSIONALE DI \"FUNZIONARIO TECNICO\" – AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE DA INSERIRE PRESSO L'AREA TERRITORIO",
+   "sedi": [
+    "Lombardia",
+    "Como"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.tremezzina.co.it/amministrazione/trasparenza/bandi_di_concorso/scheda_bando_di_concorso_51.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-10",
+    "LM-23",
+    "LM-24",
+    "LM-3",
+    "LM-4"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:591130fd19434cfbabc41dc0b079c65a",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Camparada",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=591130fd19434cfbabc41dc0b079c65a",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "COMUNE DI CAMPARADA - AVVISO PUBBLICO DI SELEZIONE EX ART. 110, COMMA 1, DEL T.U.E.L., PER IL CONFERIMENTO DI UN INCARICO A TEMPO DETERMINATO E PARZIALE (18 ORE) DI FUNZIONARIO TECNICO A CUI ATTRIBUIRE L’INCARICO DI ELEVATA QUALIFICAZIONE IN QUALITÀ DI RESPONSABILE DELL’AREA TECNICA",
+   "sedi": [
+    "Lombardia",
+    "Monza e della Brianza"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-4",
+    "LM-48"
+   ],
+   "vecchie": [
+    "28/S",
+    "3/S",
+    "4/S",
+    "54/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:0947c943009d48b88b73eb8859d6c1e1",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Tremezzina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0947c943009d48b88b73eb8859d6c1e1",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI UN POSTO A TEMPO PIENO E INDETERMINATO CON PROFILO PROFESSIONALE DI FUNZIONARIO TECNICO – AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE DA INSERIRE PRESSO L'AREA TERRITORIO",
+   "sedi": [
+    "Lombardia",
+    "Como"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.tremezzina.co.it/amministrazione/trasparenza/bandi_di_concorso/scheda_bando_di_concorso_50.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-23",
+    "LM-24",
+    "LM-3",
+    "LM-35",
+    "LM-4"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:447737ec871d41a3921f5366119cf51e",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Banzi",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=447737ec871d41a3921f5366119cf51e",
+   "scadenza": "12 gennaio 2027",
+   "titolo": "COPERTURA DI N.1 POSTO A TEMPO PIENO E INDETERMINATO - AREA DEGLI ISTRUTTORI - PROFILO PROFESSIONALE \"ISTRUTTORE AMMINISTRATIVO CONTABILE\" -MEDIANTE UTILIZZO DI GRADUATORIE DI PUBBLICI CONCORSI APPROVATE DA ALTRI ENTI.",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.banzi.pz.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:400369887b3a4255a3ebf3c35728eff7",
+   "pubblicato": "2026-12-21",
+   "ente": "Ministero della Salute - Direzione Generale del personale, dell'organizzazione e del bilancio DGPOB",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=400369887b3a4255a3ebf3c35728eff7",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "Avviso di mobilità volontaria, ai sensi dell’art. 30 del decreto legislativo n. 165/2001 e ss.mm.ii., per l’immissione nei ruoli del Ministero della salute di n. 6 unità di dirigente sanitario veterinario, per le esigenze del PCF di Genova e del PCF di Malpensa",
+   "sedi": [
+    "Lombardia",
+    "Liguria",
+    "Milano",
+    "Genova"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.salute.gov.it/new/it/concorso/avviso-di-mobilita-volontaria-limmissione-nei-ruoli-del-ministero-della-salute-tempo-2/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:0d5cf41fa22a4aa8b342065b610e3c99",
+   "pubblicato": "2026-12-21",
+   "ente": "CONSERVATORIO STATALE DI MUSICA L.PEROSI",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=0d5cf41fa22a4aa8b342065b610e3c99",
+   "scadenza": "10 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE COMPARATIVA PER TITOLI PER IL CONFERIMENTO DI INCARICO TEMPORANEO– AFAM032 “Canto per i nuovi linguaggi musicali”, profilo COMJ/12 “Canto jazz”",
+   "sedi": [
+    "Molise",
+    "Campobasso"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.conservatorioperosi.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:2548c93145c244439c7b462bdf8a9646",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Latina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2548c93145c244439c7b462bdf8a9646",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "AVVISO RISERVATO AI DIPENDENTI DI RUOLO DEL COMUNE DI LATINA DI PROCEDURA PER LE PROGRESSIONI VERTICALI TRA CATEGORIE DIVERSE IN ATTUAZIONE DELL’ART. 52 C. 1-BIS DEL D.LGS. N.165/2001, COME MODIFICATO DAL D.L. 09/06/2021 N. 80 CONV. CON MODIFICAZIONI DALLA L. 06/08/2021 N. 113, CD. “SPECIALE IN DEROGA”, AI SENSI ART. 13 CO. 6 CCNL FL 2019-2021, COME MODIF. DALL’ART. 12 DEL CCNL FL 23/02/2026 PER N. 1 UNITÀ DELL’AREA DEI FUNZIONARI E DELL’E.Q. PROFILO “FUNZIONARIO TECNICO” - EX CAT. D1.",
+   "sedi": [
+    "Lazio",
+    "Latina"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:c53ba6c625e7433f90e740fc276a9430",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Latina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c53ba6c625e7433f90e740fc276a9430",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "AVVISO RISERVATO AI DIPENDENTI DI RUOLO DEL COMUNE DI LATINA DI PROCEDURA PER LE PROGRESSIONI VERTICALI TRA CATEGORIE DIVERSE IN ATTUAZIONE DELL’ART. 52 CO. 1-BIS D.LGS. N.165/2001, COME MODIF. DAL DL 09/06/2021 N. 80 CONV. CON MODIFICAZIONI DALLA L. 06/08/2021 N. 113, CD. “SPECIALE IN DEROGA”, AI SENSI DELL'ART. 13 CO. 6 CCNL FL 2019-2021, COME MODIF. DALL’ART. 12 CCNL FL 23/02/2026, PER N. 3 UNITÀ DELL’AREA DEI FUNZIONARI E DELL' E.Q. PROFILO “FUNZIONARIO AMMINISTRATIVO” - EX CAT. D1.",
+   "sedi": [
+    "Lazio",
+    "Latina"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "http://trasparenza.comune.latina.it/web/albo/trasparenza"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:4d8ec8fb5202414b8dc69481de911bb9",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Latina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4d8ec8fb5202414b8dc69481de911bb9",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "AVVISO RISERVATO AI DIPENDENTI DI RUOLO DEL COMUNE DI LATINA DI PROCEDURA PER LE PROGRESSIONI VERTICALI TRA CATEGORIE DIVERSE, IN ATTUAZIONE DELL’ART. 52 C. 1-BIS DEL D.LGS. N.165/2001, COME MODIFICATO DAL D.L. 09/06/2021 N. 80, CONV. CON MODIFICAZIONI DALLA L. 06/08/2021 N. 113, CD. “SPECIALE IN DEROGA”, AI SENSI ART. 13 CO. 6 CCNL FL 2019-2021, COME MODIFICATO DALL’ART. 12 DEL CCNL FL 23/02/2026, PER N. 2 UNITÀ DELL’AREA DEGLI OPERATORI ESPERTI - PROFILO: “OPERATORE ESPERTO” - EX CAT. B1",
+   "sedi": [
+    "Lazio",
+    "Latina"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "http://trasparenza.comune.latina.it/web/albo/trasparenza"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:466bda5f06e0435398bf9f0e098040f8",
+   "pubblicato": "2026-12-21",
+   "ente": "Accademia Nazionale D'Arte Drammatica",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=466bda5f06e0435398bf9f0e098040f8",
+   "scadenza": "4 gennaio 2027",
+   "titolo": "BANDO DI SELEZIONE COMPARATIVA PER TITOLI FINALIZZATO AL CONFERIMENTO DI N. 1 ATTIVITÀ DI SUPPORTO ALLA PRODUZIONE",
+   "sedi": [
+    "Lazio"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://silviodamico.trasparenza.info/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-56",
+    "LM-63",
+    "LM-77",
+    "LMG/01"
+   ],
+   "vecchie": [
+    "102/S",
+    "22/S",
+    "64/S",
+    "71/S",
+    "84/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:01e21584ef51463bb4b170bb780fbdba",
+   "pubblicato": "2026-12-21",
+   "ente": "Accademia Nazionale D'Arte Drammatica",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=01e21584ef51463bb4b170bb780fbdba",
+   "scadenza": "4 gennaio 2027",
+   "titolo": "BANDO PER TITOLI FINALIZZATO AL CONFERIMENTO DELL’INCARICO INDIVIDUALE DI N. 1 COSTUMISTA",
+   "sedi": [
+    "Lazio"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://silviodamico.trasparenza.info/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-56",
+    "LM-63",
+    "LM-77",
+    "LMG/01"
+   ],
+   "vecchie": [
+    "102/S",
+    "22/S",
+    "64/S",
+    "71/S",
+    "84/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:c9648a70003144c78265c947ffa7ba95",
+   "pubblicato": "2026-12-21",
+   "ente": "Accademia Nazionale D'Arte Drammatica",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c9648a70003144c78265c947ffa7ba95",
+   "scadenza": "4 gennaio 2027",
+   "titolo": "BANDO PER TITOLI FINALIZZATO AL CONFERIMENTO DELL’INCARICO INDIVIDUALE DI N. 1 LIGHT DESIGNER",
+   "sedi": [
+    "Lazio"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://silviodamico.trasparenza.info/bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-56",
+    "LM-63",
+    "LM-77",
+    "LMG/01"
+   ],
+   "vecchie": [
+    "102/S",
+    "22/S",
+    "64/S",
+    "71/S",
+    "84/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:5d679892bda642d09d0f6a5c15890f71",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Camparada",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5d679892bda642d09d0f6a5c15890f71",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "COMUNE DI CAMPARADA - BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI DUE POSTI DI ISTRUTTORE AMMINISTRATIVO CONTABILE - AREA DEGLI ISTRUTTORI – (EX CAT. C – POSIZIONE ECONOMICA INIZIALE) A TEMPO PIENO 36 ORE SETTIMANALI E INDETERMINATO DA ASSEGNARE ALL’AREA AMMINISTRATIVA E AFFARI GENERALI ED ECONOMICO-FINANZIARIA PER IL COMUNE DI CAMPARADA CON RISERVA A FAVORE DEI VOLONTARI DELLE FORZE ARMATE",
+   "sedi": [
+    "Lombardia",
+    "Monza e della Brianza"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:251c558809b9420898ae47828175e1fe",
+   "pubblicato": "2026-12-21",
+   "ente": "Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=251c558809b9420898ae47828175e1fe",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Bando di Concorso pubblico esterno per esami per la copertura di n. 2 posto/i di “OPERATORE DI UFFICIO” (par. 130) – a tempo determinato - tempo pieno da destinare a settore Amministrativo - Ufficio Supporto Operativo di Gestione, della Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como, con sede di servizio a DIREZIONE DI ESERCIZIO LAGO DI COMO (CO), DIREZIONE DI ESERCIZIO LAGO MAGGIORE (NO), DIREZIONE DI ESERCIZIO LAGO DI GARDA (BS)",
+   "sedi": [
+    "Lombardia",
+    "Piemonte",
+    "Brescia",
+    "Como",
+    "Novara"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.navigazionelaghi.it/bandi/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:c80abca1cb21451da42cb19f932d5ca0",
+   "pubblicato": "2026-12-21",
+   "ente": "Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c80abca1cb21451da42cb19f932d5ca0",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Bando di Concorso pubblico esterno per esami per la copertura di n. 27 posto/i di “OPERATORE GENERICO” (par. 116) – a tempo determinato - tempo pieno da destinare a settore - Settore Naviganti, della Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como, con sede di servizio a DIREZIONE DI ESERCIZIO LAGO DI COMO (CO), DIREZIONE DI ESERCIZIO LAGO MAGGIORE (NO), DIREZIONE DI ESERCIZIO LAGO DI GARDA (BS)",
+   "sedi": [
+    "Piemonte",
+    "Veneto",
+    "Lombardia",
+    "Trentino Alto Adige",
+    "Como",
+    "Brescia",
+    "Trento",
+    "Verbano-Cusio-Ossola",
+    "Verona",
+    "Novara"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.navigazionelaghi.it/bandi/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:b967b152bd29435ba3e0b9a8906245b1",
+   "pubblicato": "2026-12-21",
+   "ente": "Ente Ospedaliero Specializzato in Gastroenterologia Istituto Nazionale di Ricovero e Cura a Carattere Scientifico S. de Bellis",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=b967b152bd29435ba3e0b9a8906245b1",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Stabilizzazione del personale, profilo professionale APSF Infermiere.",
+   "sedi": [
+    "Puglia",
+    "Bari"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://sanita.puglia.it/aol/listRepertorio",
+    "https://sanita.puglia.it/aol/listRepertorio"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:f6aca8a6ebae4ab5bc2adf29f4a9b2d6",
+   "pubblicato": "2026-12-21",
+   "ente": "Ente Ospedaliero Specializzato in Gastroenterologia Istituto Nazionale di Ricovero e Cura a Carattere Scientifico S. de Bellis",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f6aca8a6ebae4ab5bc2adf29f4a9b2d6",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "Avviso Pubblico di mobilità volontaria, per titoli e colloquio, regionale ed interregionale tra Aziende ed Enti del Comparto Sanità del Servizio Sanitario Nazionale per la copertura di n. 2 posti di Dirigente Medico Disciplina Gastroenterologia, ai sensi dell’art. 30 del D.Lgs. n. 165/2001 e ss.mm.ii. e dell’art. 54 del C.C.N.L. dell’Area Sanità Triennio 2016-2018.",
+   "sedi": [
+    "Puglia",
+    "Bari"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://sanita.puglia.it/aol/listRepertorio",
+    "https://sanita.puglia.it/aol/listRepertorio"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:20d4a6cf5a464e8aa70a4cd1b509d5f2",
+   "pubblicato": "2026-12-21",
+   "ente": "Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=20d4a6cf5a464e8aa70a4cd1b509d5f2",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Bando di Concorso pubblico esterno per esami per la copertura di n. 1 posto/i di “COLLABORATORE DI UFFICIO AMMINISTRATIVO” (par. 175) – Area professionale 3a – Area operativa amministrazione e servizi, a tempo determinato - tempo pieno da destinare a settore Amministrativo - Ufficio Segreteria, della Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como, con sede di servizio a MILANO (MI)",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.navigazionelaghi.it/bandi/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:5cb6f26214ee4dd6bad0c5f849670d36",
+   "pubblicato": "2026-12-21",
+   "ente": "Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5cb6f26214ee4dd6bad0c5f849670d36",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Bando di Concorso pubblico esterno per esami per la copertura di n. 100 posto/i di “MARINAIO” (par. 121) – a tempo determinato - tempo pieno da destinare a settore Naviganti - Settore Naviganti, della Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como, con sede di servizio a DIREZIONE DI ESERCIZIO LAGO DI COMO (CO), DIREZIONE DI ESERCIZIO LAGO MAGGIORE (NO), DIREZIONE DI ESERCIZIO LAGO DI GARDA (BS)",
+   "sedi": [
+    "Lombardia",
+    "Piemonte",
+    "Trentino Alto Adige",
+    "Veneto",
+    "Novara",
+    "Como",
+    "Varese",
+    "Brescia",
+    "Verbano-Cusio-Ossola",
+    "Trento"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.navigazionelaghi.it/bandi/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:58829352a15348c2bf8dfc39564fbd18",
+   "pubblicato": "2026-12-21",
+   "ente": "Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=58829352a15348c2bf8dfc39564fbd18",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Concorso pubblico per esami, ai fini della copertura di n. 1 posto di dirigente a tempo pieno e indeterminato, da destinare alla Direzione Gestione Sviluppo delle Risorse Umane della Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como.",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.navigazionelaghi.it/bandi/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:c8c4f4b8284b4e4690dfbe7836f04881",
+   "pubblicato": "2026-12-21",
+   "ente": "Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c8c4f4b8284b4e4690dfbe7836f04881",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Bando di Concorso pubblico esterno per esami per la copertura di n. 1 posto/i di “OPERATORE QUALIFICATO DI UFFICIO AMM.VO (Pos.1)” (par. 140) – Area professionale 3a – Area operativa amministrazione e servizi, a tempo determinato - tempo pieno da destinare a settore Amministrativo - Ufficio Segreteria, della Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como, con sede di servizio a MILANO (MI)",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.navigazionelaghi.it/bandi/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:52a7c84c19544cb5b5b8e62dcbba009d",
+   "pubblicato": "2026-12-21",
+   "ente": "Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=52a7c84c19544cb5b5b8e62dcbba009d",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "Bando di Concorso pubblico esterno per esami per la copertura di n. 1 posto/i di “OPERATORE DI UFFICIO” (par. 130) – Area professionale 3a – Area operativa amministrazione e servizi, a tempo determinato - tempo pieno da destinare a settore Amministrativo - Ufficio Movimento, della Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como, con sede di servizio a DIREZIONE DI ESERCIZIO LAGO DI COMO (CO), DIREZIONE DI ESERCIZIO LAGO MAGGIORE (NO), DIREZIONE DI ESERCIZIO LAGO DI GARDA (BS)",
+   "sedi": [
+    "Piemonte",
+    "Lombardia",
+    "Novara",
+    "Brescia",
+    "Como"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.navigazionelaghi.it/bandi/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:c173ea3ff4104a01b0e411e129a8583c",
+   "pubblicato": "2026-12-21",
+   "ente": "Unione Dei Comuni Terre di Pianura",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c173ea3ff4104a01b0e411e129a8583c",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "AVVISO DI SELEZIONE PUBBLICA PER L’ASSUNZIONE CON CONTRATTO DI LAVORO A TEMPO DETERMINATO E PIENO, EX ART. 110 COMMA 1 DEL D.LGS. 267/2000, DI UN “FUNZIONARIO TECNICO”, AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE, CUI ATTRIBUIRE L’INCARICO DI ELEVATA QUALIFICAZIONE DI RESPONSABILITÀ DEL 2° SETTORE “SERVIZI AL TERRITORIO” DEL COMUNE DI MINERBIO",
+   "sedi": [
+    "Emilia Romagna",
+    "Bologna"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:309ca8323ce943fcac81bdf19255a641",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Atri",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=309ca8323ce943fcac81bdf19255a641",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "COMUNE DI ATRI-CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA DI N.1 POSTO DI ISTRUTTORE profilo professionale TECNICO- A TEMPO INDETERMINATO PART-TIME (50,00%) -FATTA SALVA LA RISERVA",
+   "sedi": [
+    "Abruzzo",
+    "Teramo"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.atri.te.it/it"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-35",
+    "LM-4",
+    "LM-48"
+   ],
+   "vecchie": [
+    "28/S",
+    "3/S",
+    "38/S",
+    "4/S",
+    "54/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:9de28a145ddf440e8ee394f89fe6599c",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Quinto Vicentino",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9de28a145ddf440e8ee394f89fe6599c",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "COMUNE DI QUINTO VICENTINO - AVVISO DI MOBILITA’ ESTERNA VOLONTARIA, AI SENSI DELL’ART. 30 DEL D.LGS. 30 MARZO 2001 N.165, PER N.1 POSTO A TEMPO PIENO ED INDETERMINATO DI ISTRUTTORE TECNICO – AREA DEGLI ISTRUTTORI CCNL FUNZIONI LOCALI – DA ASSEGNARE ALL’AREA LAVORI PUBBLICI / MANUTENZIONI.",
+   "sedi": [
+    "Veneto",
+    "Vicenza"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.quintovicentino.vi.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:beb7334c15fb4c09ac3044cd2a3fc8ec",
+   "pubblicato": "2026-12-21",
+   "ente": "Alma Mater Studiorum - Universita' di Bologna",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=beb7334c15fb4c09ac3044cd2a3fc8ec",
+   "scadenza": "19 gennaio 2027",
+   "titolo": "Rif. 22 - Avviso di mobilità esterna per n. 1 (un) posto Area dei Funzionari – Settore scientifico-tecnologico – con competenze in ambito Fisica applicata e Biofisica, per le esigenze del Dipartimento di Fisica e Astronomia \"Augusto Righi\" presso l'Unità di Laboratorio Ricerca 50% e Unità di laboratorio Didattica 50%, dei Servizi tecnici dei laboratori specialistici, sede di Bologna dell'Alma Mater Studiorum - Università di Bologna",
+   "sedi": [
+    "Emilia Romagna",
+    "Bologna"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.unibo.it/it/ateneo/lavora-con-noi"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:350a9d71461346adb36cabf21ef232cd",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Lainate",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=350a9d71461346adb36cabf21ef232cd",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "SELEZIONE PUBBLICA PER ESAMI PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N.1 FUNZIONARIO DI POLIZIA LOCALE – AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://lainate.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1489180119"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:8336f7e2fff14d719b908f08737ad72d",
+   "pubblicato": "2026-12-21",
+   "ente": "Universita' degli Studi del Molise",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8336f7e2fff14d719b908f08737ad72d",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "UNIMOL - CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 2 POSTI DI PERSONALE TECNICO-AMMINISTRATIVO, AREA DEI COLLABORATORI, SETTORE AMMINISTRATIVO, CON RAPPORTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO DELLA DURATA DI 30 MESI, IN REGIME ORARIO A TEMPO PIENO, DI CUI N.1 POSTO PRIORITARIAMENTE RISERVATO ALLE CATEGORIE DI VOLONTARI DELLE FORZE ARMATE IN FERMA BREVE O IN FERMA PREFISSATA DI CUI AL D.LGS 15.3.2010 N. 66 (COD.6-2026)",
+   "sedi": [
+    "Molise"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www3.unimol.it/ateneo/bandi/concorsi-pubblici-tempo-determinato-2026",
+    "https://pica.cineca.it/unimol/6-2026/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:36a044aea09b45f58e6aca725c11b0f7",
+   "pubblicato": "2026-12-21",
+   "ente": "Universita' degli Studi del Molise",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=36a044aea09b45f58e6aca725c11b0f7",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "UNIMOL - CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA DI N. 2 POSTI DI PERSONALE TECNICO-AMMINISTRATIVO, AREA DEI FUNZIONARI, SETTORE SCIENTIFICO-TECNOLOGICO, CON RAPPORTO DI LAVORO SUBORDINATO A TEMPO DETERMINATO DELLA DURATA DI 30 MESI, IN REGIME ORARIO A TEMPO PIENO (COD.7-2026)",
+   "sedi": [
+    "Molise"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www3.unimol.it/ateneo/bandi/concorsi-pubblici-tempo-determinato-2026",
+    "https://pica.cineca.it/unimol/7-2026/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:ef292d88f4c749c5833128c3b41bcec8",
+   "pubblicato": "2026-12-21",
+   "ente": "Unione dei Comuni dell'Appennino Bolognese",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=ef292d88f4c749c5833128c3b41bcec8",
+   "scadenza": "25 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N.1 POSTO A TEMPO PIENO ED INDETERMINATO NEL PROFILO PROFESSIONALE DI \"ISTRUTTORE DIRETTIVO TECNICO\"AREA DEI FUNZIONARI EQ, PRESSO IL COMUNE DI MONZUNO.",
+   "sedi": [
+    "Emilia Romagna",
+    "Bologna"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.unioneappennino.bo.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:c0fd0ff4861c44f2a029fdaec1cc13ca",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Tremezzina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c0fd0ff4861c44f2a029fdaec1cc13ca",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO DI MOBILITÀ VOLONTARIA ESTERNA AI SENSI DELL'ART. 30, COMMA 1, DEL D. LGS. 165/2001, PER LA COPERTURA DI N. 1 POSTO DI FUNZIONARIO DI POLIZIA LOCALE, AREA DEI FUNZIONARI E DELL'ELEVATA QUALIFICAZIONE, A TEMPO PIENO E INDETERMINATO, DA INSERIRE PRESSO L'AREA 4 \"POLIZIA LOCALE\".",
+   "sedi": [
+    "Lombardia",
+    "Como"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://www.comune.tremezzina.co.it/amministrazione/trasparenza/bandi_di_concorso/scheda_bando_di_concorso_48.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:eff76a561563412da9313fa58e5353ba",
+   "pubblicato": "2026-12-21",
+   "ente": "Ministero della Giustizia - Ufficio Centrale Archivi Notarili",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=eff76a561563412da9313fa58e5353ba",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "Avviso di mobilità volontaria per l’inquadramento a tempo indeterminato di n. 2 unità di personale nel ruolo dei dirigenti di seconda fascia dell’Amministrazione Autonoma degli Archivi notarili – Ministero della Giustizia, ai sensi dell’art. 30 del d.lgs. 165/2001 e successive modificazioni e integrazioni.",
+   "sedi": [
+    "Nazionale"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:abc199f324914d4c803e72cc4cdffb9c",
+   "pubblicato": "2026-12-21",
+   "ente": "COMUNITA' DEL FRIULI ORIENTALE",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=abc199f324914d4c803e72cc4cdffb9c",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "COMUNITA' DEL FRIULI ORIENTALE",
+   "sedi": [
+    "Friuli Venezia Giulia",
+    "Udine"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://friuliorientale.comunitafvg.it/it/amministrazione-trasparente-47857/bandi-di-concorso-47882",
+    "https://friuliorientale.comunitafvg.it/it/amministrazione-trasparente-47857/bandi-di-concorso-47882"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-25",
+    "L-31",
+    "L-7",
+    "L-9",
+    "LM-18",
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-33",
+    "LM-35",
+    "LM-4",
+    "LM-48",
+    "LM-66",
+    "LM-69"
+   ],
+   "vecchie": [
+    "28/S",
+    "3/S",
+    "36/S",
+    "38/S",
+    "4/S",
+    "54/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:6e523878f02846dfaaa6b260fa6880fb",
+   "pubblicato": "2026-12-21",
+   "ente": "Istituto Nazionale di Fisica Nucleare",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6e523878f02846dfaaa6b260fa6880fb",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Concorso per titoli ed esami per 1 posto per il profilo professionale di Collaboratore di Amministrazione di VII livello professionale con contratto di lavoro a tempo determinato - cod. TD/AC/C7/29448",
+   "sedi": [
+    "Lazio",
+    "Roma"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://jobs.dsi.infn.it/index.php?tipo=Tempo%20Determinato"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-52",
+    "LM-62",
+    "LM-63"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:57759d9cbc564ac39c71b93f4ea3582b",
+   "pubblicato": "2026-12-21",
+   "ente": "Presidenza del Consiglio dei Ministri",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=57759d9cbc564ac39c71b93f4ea3582b",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "AVVISO DI MOBILITÀ AI SENSI DELL’ARTICOLO 30 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165, PER LA COPERTURA DI 16 POSTI DI CATEGORIA “A” DA DESTINARE AL DIPARTIMENTO CASA ITALIA",
+   "sedi": [
+    "Lazio"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:c86c741855004a74b4aff2d7e444970d",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di San Zenone al Lambro",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c86c741855004a74b4aff2d7e444970d",
+   "scadenza": "25 gennaio 2027",
+   "titolo": "BANDO DI CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 (UN) POSTO DI ISTRUTTORE TECNICO – AREA DEGLI ISTRUTTORI (EX CATEGORIA GIURIDICA C)",
+   "sedi": [
+    "Lombardia",
+    "Milano"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-17",
+    "L-21",
+    "L-23",
+    "L-7",
+    "LM-23",
+    "LM-24",
+    "LM-26",
+    "LM-3",
+    "LM-35",
+    "LM-4",
+    "LM-48"
+   ],
+   "vecchie": [
+    "28/S",
+    "3/S",
+    "38/S",
+    "4/S",
+    "54/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:41bd08c908dd4ef2b7e958f3bde341bf",
+   "pubblicato": "2026-12-21",
+   "ente": "Accademia di Belle Arti di Roma",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=41bd08c908dd4ef2b7e958f3bde341bf",
+   "scadenza": "15 gennaio 2027",
+   "titolo": "PROCEDURA SELETTIVA PUBBLICA, PER ESAMI E TITOLI, PER LA FORMAZIONE DI UNA GRADUATORIA DI MERITO PER LA COPERTURA DI N. 3 POSTI PROFILO DI ASSISTENTE AMMINISTRATIVO AREA II CCNL COMPARTO ISTRUZIONE E RICERCA – SEZIONE AFAM",
+   "sedi": [
+    "Lazio",
+    "Roma"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:84c719ce1b454122833ca391c5698ce4",
+   "pubblicato": "2026-12-21",
+   "ente": "Accademia di Belle Arti di Roma",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=84c719ce1b454122833ca391c5698ce4",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "SELEZIONE PUBBLICA PER TITOLI ED ESAMI PER L’ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 UNITÀ DI PERSONALE DELL’AREA DEI FUNZIONARI – SETTORE AMMINISTRATIVO/GESTIONALE e s.m.i., AI SENSI DELL’ART. 156 E DELL’ALLEGATO I DEL CCNL 18.01.2024, TRIENNIO 2019-2021, COMPARTO ISTRUZIONE E RICERCA – SEZIONE AFAM.",
+   "sedi": [
+    "Lazio",
+    "Roma"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:22ef4cc2de9b403b8fee8d5bb8ddd80a",
+   "pubblicato": "2026-12-21",
+   "ente": "Regione Autonoma della Sardegna - Servizio Concorsi",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=22ef4cc2de9b403b8fee8d5bb8ddd80a",
+   "scadenza": "10 gennaio 2027",
+   "titolo": "Approvazione dell’avviso pubblico ricognitivo di manifestazione di interesse per l’eventuale acquisizione in posizione di comando, per 24 mesi, di personale non dirigente proveniente da altre pubbliche amministrazioni. Attuazione della sezione 3.3.1 del PIAO 2026-2028.",
+   "sedi": [
+    "Sardegna"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.regione.sardegna.it/atti-bandi-archivi/atti-amministrativi/concorsi-e-selezioni/179786214987475"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:50171cf1388c46ac8cc5b3e13b6987a8",
+   "pubblicato": "2026-12-21",
+   "ente": "Unione Valdera",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=50171cf1388c46ac8cc5b3e13b6987a8",
+   "scadenza": "12 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO INDETERMINATO E PIENO DI N. 5 POSTI NELL’AREA DEGLI ISTRUTTORI – PROFILO PROFESSIONALE “ISTRUTTORE AMMINISTRATIVO CONTABILE” PER L’UNIONE VALDERA (N. 3 DI CUI N. 1 POSTO RISERVATO AI DISABILI DI CUI ALL’ART. 1 LEGGE 12 MARZO 1999 N. 68), PER I COMUNI DI BIENTINA (N. 1) E CALCINAIA (N. 1).",
+   "sedi": [
+    "Toscana",
+    "Pisa"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:6da17c5bd5e6495f858ff9d96ea6ceb8",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Castenaso",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6da17c5bd5e6495f858ff9d96ea6ceb8",
+   "scadenza": "10 gennaio 2027",
+   "titolo": "Concorso pubblico, per soli esami, per l'assunzione a tempo pieno e indeterminato di n. 1 unità con profilo professionale di “Istruttore Amministrativo”, Area degli Istruttori del vigente CCNL per il personale del comparto Funzioni locali, da assegnare all'Area Tecnica e Patrimonio - U.O. Lavori pubblici, del Comune di Castenaso.",
+   "sedi": [
+    "Emilia Romagna",
+    "Bologna"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://servizi-castenaso.e-pal.it/L190/backoffice/index.zul"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:f408bf55d9b64aa1a1779e0e800bed0a",
+   "pubblicato": "2026-12-21",
+   "ente": "Provincia di Teramo",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f408bf55d9b64aa1a1779e0e800bed0a",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 2 POSTI DI FUNZIONARIO AMMINISTRATIVO - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE, A TEMPO PIENO E INDETERMINATO, con riserva di n. 1 posto a favore degli Operatori volontari del Servizio Civile, ai sensi dell'art. 18 comma 4 del decreto legislativo 6 marzo 2017, n. 40, se in possesso dei requisiti previsti dal bando.",
+   "sedi": [
+    "Abruzzo",
+    "Teramo"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.provte.cloud/7jzz6"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-14",
+    "L-16",
+    "L-18",
+    "L-33",
+    "L-36",
+    "LM-52",
+    "LM-56",
+    "LM-62",
+    "LM-63",
+    "LM-77",
+    "LM-81",
+    "LM-87",
+    "LM-88",
+    "LM-90",
+    "LMG/01"
+   ],
+   "vecchie": [
+    "102/S",
+    "22/S",
+    "57/S",
+    "60/S",
+    "64/S",
+    "70/S",
+    "71/S",
+    "84/S",
+    "88/S",
+    "89/S",
+    "99/S"
+   ],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:326e915fe1a54309ab9292574f7ddf77",
+   "pubblicato": "2026-12-21",
+   "ente": "Istituto Nazionale di documentazione, Innovazione e Ricerca Educativa",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=326e915fe1a54309ab9292574f7ddf77",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "SELEZIONE PUBBLICA PER TITOLI ED EVENTUALE COLLOQUIO PER LA FORMAZIONE DI UNA GRADUATORIA PER IL CONFERIMENTO DI UN INCARICO DI COLLABORAZIONE A SUPPORTO DEL PROGETTO “FORMAZIONE NEOASSUNTI BIENNIO SCOLASTICO 2026/2027 E 2027/2028” – PROFILO ESPERTO SENIOR IN FORMAZIONE – (CODICE SEL 23/2026)",
+   "sedi": [
+    "Lazio",
+    "Campania",
+    "Piemonte",
+    "Toscana"
+   ],
+   "categoria": "Selezione Professionisti ed Esperti",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:74ee2bc607fd473c8e172b302317ad62",
+   "pubblicato": "2026-12-21",
+   "ente": "UNIONE DELLE TERRE D'ARGINE",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=74ee2bc607fd473c8e172b302317ad62",
+   "scadenza": "21 gennaio 2027",
+   "titolo": "UNIONE DELLE TERRE D’ARGINE / CONCORSO PER ESAMI RISERVATO AGLI STUDENTI FREQUENTANTI L’UNIVERSITA’ DEGLI STUDI DI MODENA E REGGIO EMILIA (UNIMORE) IN POSSESSO DEI REQUISITI PRESCRITTI DAL D.L. N. 44/2023 / CONTRATTO DI FORMAZIONE E LAVORO DI 24 MESI / TEMPO PARZIALE A 18 ORE SETTIMANALI / 1 ESPERTO/A DI ATTUAZIONE POLICY/PROGETTI - WELFARE - AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE / SETTORE SERVIZI SOCIALI",
+   "sedi": [
+    "Emilia Romagna",
+    "Modena"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://trasparenza.terredargine.it/unioneterredargine/?page_id=753&voceamt=128"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-12",
+    "L-14",
+    "L-18",
+    "L-19",
+    "L-20",
+    "L-33",
+    "L-41",
+    "L-42",
+    "LM-1",
+    "LM-16",
+    "LM-37",
+    "LM-38",
+    "LMG/01"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:5d5278836015409eb04ebdd863cd104c",
+   "pubblicato": "2026-12-21",
+   "ente": "Azienda Socio Sanitaria Territoriale di Pavia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5d5278836015409eb04ebdd863cd104c",
+   "scadenza": "6 gennaio 2027",
+   "titolo": "SELEZIONE PUBBLICA, PER TITOLI E COLLOQUIO, FINALIZZATA AL RECLUTAMENTO DI UNO PSICOLOGO AL QUALE CONFERIRE INCARICO DI LAVORO AUTONOMO, IN REGIME FISCALE DI LIBERA PROFESSIONE",
+   "sedi": [
+    "Lombardia",
+    "Pavia"
+   ],
+   "categoria": "Selezione Professionisti ed Esperti",
+   "urls": [
+    "https://asst-pavia.portaletrasparenza.net/it/trasparenza/bandi-di-concorso/bandi-e-avvisi-di-selezione-per-i-quali-e-possibile-presentare-domanda-di-partecipazione.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "LM-51"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:d2ec9a5137584b28a4267e9946db95f6",
+   "pubblicato": "2026-12-21",
+   "ente": "Conservatorio statale di musica A. Vivaldi di Alessandria",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d2ec9a5137584b28a4267e9946db95f6",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "PROCEDURA COMPARATIVA ESTERNA PUBBLICA PER IL CONFERIMENTO DI INCARICHI DI DOCENZA PER LA DISCIPLINA “ITALIANO PER STRANIERI – recupero debiti”",
+   "sedi": [
+    "Piemonte",
+    "Alessandria"
+   ],
+   "categoria": "Selezione Professionisti ed Esperti",
+   "urls": [
+    "https://www.conservatoriovivaldi.it/trasparenza/bandi-concorso/",
+    "https://www.conservatoriovivaldi.it/trasparenza/bandi-concorso/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:5064e6c4238748a4b2c0e1981f3475c9",
+   "pubblicato": "2026-12-21",
+   "ente": "Azienda Socio Sanitaria Territoriale di Pavia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5064e6c4238748a4b2c0e1981f3475c9",
+   "scadenza": "6 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO, PER TITOLI E COLLOQUIO, PER N.1 POSTO DI DIRIGENTE FARMACISTA - DISCIPLINA DI FARMACIA OSPEDALIERA - , CON DESTINAZIONE FUNZIONALE INIZIALE PRESSO LA SC FARMACIA OSPEDALIERA – SEDE DI VIGEVANO-.",
+   "sedi": [
+    "Lombardia",
+    "Pavia"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://asst-pavia.portaletrasparenza.net/it/trasparenza/bandi-di-concorso/bandi-e-avvisi-di-selezione-per-i-quali-e-possibile-presentare-domanda-di-partecipazione.html"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:2036b7ae97e74adeaee07e43b2723779",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Baressa",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2036b7ae97e74adeaee07e43b2723779",
+   "scadenza": "11 gennaio 2027",
+   "titolo": "Assunzione di n. 1 Istruttore di vigilanza – Area degli Istruttori. Approvazione schema di avviso per manifestazione di interesse rivolta ad idonei in graduatorie di concorsi pubblici espletati da altri e enti schema di istanza..",
+   "sedi": [
+    "Sardegna",
+    "Oristano"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.baressa.or.it/Dettagliconcorsi?ID=88143-2",
+    "https://www.comune.baressa.or.it/Dettagliconcorsi?ID=88143-2"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:f5a18c9c24b44233add86deeb52fd587",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Galatina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=f5a18c9c24b44233add86deeb52fd587",
+   "scadenza": "31 dicembre 2026",
+   "titolo": "AVVISO PUBBLICO DI SELEZIONE COMPARATIVA, PER SOLI TITOLI, PER IL CONFERIMENTO DI UN INCARICO DI REVISORE CONTABILE INDIPENDENTE PER LA VERIFICA E CERTIFICAZIONE DELLE SPESE SOSTENUTE NELL'AMBITO DEL PROGETTO SAI DEL COMUNE DI GALATINA (CATEGORIA ORDINARI) - PROG-638-PR-4 PER IL TRIENNIO 2026-2028 (CUP: H21J25001710001)",
+   "sedi": [
+    "Puglia",
+    "Lecce"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:23217af0695549b080a0b8339c577fc9",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Sedini",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=23217af0695549b080a0b8339c577fc9",
+   "scadenza": "20 gennaio 2027",
+   "titolo": "BANDO DI MOBILITÁ ESTERNA VOLONTARIA, AI SENSI DELL’ART. 30 DEL D.LGS. N.165/2001 PER LA COPERTURA MEDIANTE PASSAGGIO DIRETTO TRA PUBBLICHE AMMINISTRAZIONI DI N. 1 (UNO) POSTO DI ‘ISTRUTTORE AMMINISTRATIVO CONTABILE AREA DEGLI ISTRUTTORI C.C.N.L. 16.11.2022 A TEMPO INDETERMINATO E PIENO DA ASSEGNARE ALL’AREA AMMINISTRATIVA FINANZIARIA. CODICE INPA c 565/2/2026",
+   "sedi": [
+    "Sardegna",
+    "Sassari"
+   ],
+   "categoria": "Avvisi di mobilità",
+   "urls": [
+    "https://comune.sedini.ss.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
+  {
+   "id": "inpa:25cc930a2bb942cab760503f2b184176",
+   "pubblicato": "2026-12-21",
+   "ente": "Unione Tresinaro Secchia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=25cc930a2bb942cab760503f2b184176",
+   "scadenza": "5 gennaio 2027",
+   "titolo": "COMUNE DI CASALGRANDE. AVVISO DI SELEZIONE PER L’ASSUNZIONE A TEMPO DETERMINATO E PIENO DI UNA UNITÀ DI PERSONALE NEL PROFILO DI “ISTRUTTORE DIRETTIVO AMMINISTRATIVO” – AREA FUNZIONARI ED ELEVATA QUALIFICAZIONE AI SENSI DELL’ART 110 DEL TUEL DA ASSEGNARE AL SETTORE “VITA DELLA COMUNITÀ” CON ATTRIBUZIONE DELL’INCARICO DI ELEVATA QUALIFICAZIONE.",
+   "sedi": [
+    "Emilia Romagna",
+    "Reggio Emilia"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:3938402359ca44fe8e473f0fc7ee8038",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Padova",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3938402359ca44fe8e473f0fc7ee8038",
+   "scadenza": "31 dicembre 2026",
+   "titolo": "COMUNE DI PADOVA - SELEZIONE, RISERVATA AL PERSONALE INTERNO IN POSSESSO DEI REQUISITI, PER COLLOQUIO SELETTIVO E VALUTAZIONE POSITIVA DELL’ATTIVITÀ SVOLTA, AI SENSI DELL’ART. 3, COMMA 5 DEL D.L. 44/2023 (CONVERTITO DALLA L. 74/2023), PER LA STABILIZZAZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 FUNZIONARIO PROGETTI COMUNITARI, AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE, DA ASSEGNARE AL SETTORE RISORSE FINANZIARIE.",
+   "sedi": [
+    "Veneto",
+    "Padova"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
+  },
+  {
+   "id": "inpa:40904d7839904767b1dbb5e8b22398eb",
+   "pubblicato": "2026-12-21",
+   "ente": "Comune di Verona",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=40904d7839904767b1dbb5e8b22398eb",
+   "scadenza": "13 gennaio 2027",
+   "titolo": "COMUNE DI VERONA - AVVISO PUBBLICO PER LA STABILIZZAZIONE DEL PERSONALE IN POSSESSO DEI REQUISITI PREVISTI - 6 POSTI A TEMPO INDETERMINATO E PARZIALE AL 50% PROFILO PROFESSIONALE EDUCATORE ASILI NIDO A TEMPO PARZIALE AREA DEGLI ISTRUTTORI",
+   "sedi": [
+    "Veneto",
+    "Verona"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.comune.verona.it/Amministrazione-Trasparente/Bandi-di-concorso"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [
+    "L-19",
+    "LM-85"
+   ],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "inpa"
   },
   {
    "id": "inpa:a5a9dfdb34a44af09ad17cd6c5343d29",
@@ -6384,6 +9509,27 @@
    "testo_ok": true,
    "fonte": "ente",
    "ente_letto": true
+  },
+  {
+   "id": "inpa:8500adab57d34bf19cc9aff28f35c577",
+   "pubblicato": "2026-12-18",
+   "ente": "Comune di Positano",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=8500adab57d34bf19cc9aff28f35c577",
+   "scadenza": "7 gennaio 2027",
+   "titolo": "AVVISO PUBBLICO DI PROCEDURA DI STABILIZZAZIONE RISERVATA AI SOGGETTI IN POSSESSO DEI REQUISITI PREVISTI DALL’ART. 3, COMMA 5, DEL DECRETO LEGGE N. 44 DEL 22 APRILE 2023, CONVERTITO IN LEGGE N. 74 DEL 21 GIUGNO 2023, FINALIZZATA ALL’ASSUNZIONE A TEMPO INDETERMINATO PARZIALE AL 50% (18 ORE SETTIMANALI) DI N. 2 UNITÀ DI PERSONALE CON IL PROFILO PROFESSIONALE DI “ISTRUTTORE DI VIGILANZA” – AREA DEGLI ISTRUTTORI – PRESSO IL COMUNE DI POSITANO (SA).",
+   "sedi": [
+    "Campania",
+    "Salerno"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
   },
   {
    "id": "inpa:664aed5b66674d83a49bc410b0a44775",

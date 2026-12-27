@@ -1,6 +1,31 @@
 {
- "aggiornato": "2026-12-26T11:24:36+00:00",
+ "aggiornato": "2026-12-27T11:32:36+00:00",
  "bandi": [
+  {
+   "id": "inpa:916df2dda0fd4a8f8fde019c2a34e789",
+   "pubblicato": "2026-12-27",
+   "ente": "Universita' degli Studi di Messina",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=916df2dda0fd4a8f8fde019c2a34e789",
+   "scadenza": "26 gennaio 2027",
+   "titolo": "Selezione pubblica, per titoli ed esami, per il reclutamento di n. 1 unità di personale Tecnologo a tempo determinato, Area EP, per un periodo di 18 mesi, nell’ambito dell’accordo di collaborazione scientifica tra il Dipartimento di Ingegneria e il DRPC Sicilia .",
+   "sedi": [
+    "Sicilia",
+    "Messina"
+   ],
+   "categoria": "Concorso",
+   "urls": [
+    "https://www.unime.it/bandi-e-concorsi",
+    "https://pica.cineca.it/"
+   ],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": true,
+   "testo_ok": true,
+   "fonte": "ente",
+   "ente_letto": true
+  },
   {
    "id": "inpa:a937d8321d224bce8609f179de1cf5db",
    "pubblicato": "2026-12-24",

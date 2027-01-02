@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T13:28:11+00:00",
+ "aggiornato": "2027-01-02T11:53:08+00:00",
  "bandi": [
   {
    "id": "inpa:b3bbf937f8234b20af52d67275d5bdda",
@@ -48,6 +48,26 @@
    "testo_ok": true,
    "fonte": "ente",
    "ente_letto": true
+  },
+  {
+   "id": "inpa:c17deca0b0a14134bb72c438a6f8e621",
+   "pubblicato": "2027-01-01",
+   "ente": "Azienda Ospedaliera di Perugia",
+   "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=c17deca0b0a14134bb72c438a6f8e621",
+   "scadenza": "1 gennaio 2028",
+   "titolo": "CONCORSO TSRM",
+   "sedi": [
+    "Umbria"
+   ],
+   "categoria": "Concorso",
+   "urls": [],
+   "pdf_letto": true,
+   "gu": "inpa",
+   "classi": [],
+   "vecchie": [],
+   "laurea": false,
+   "testo_ok": true,
+   "fonte": "inpa"
   },
   {
    "id": "inpa:dd6c48ba6ea5481e8146ac456a771c59",
